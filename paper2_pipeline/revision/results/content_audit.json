@@ -1,0 +1,1553 @@
+{
+ "driver_facing_fields": [
+  "warning_message",
+  "maneuver_suggestion"
+ ],
+ "machine_only_fields": [
+  "reasoning",
+  "maneuver_type",
+  "urgency_level",
+  "affected_lanes",
+  "recommended_speed_reduction"
+ ],
+ "records": "results/paper2_full_assessments.json for every local arm and the template; the cloud arm is the published cloud warning (its own records)",
+ "arms": {
+  "cloud": {
+   "n": 1119,
+   "rubric_consistency_pct": null,
+   "lane_content_driver_facing": {
+    "none": 280,
+    "incidental": 739,
+    "prohibition": 74,
+    "implied_departure": 18,
+    "explicit_departure": 8
+   },
+   "departure_advice_explicit_or_implied": {
+    "n": 26,
+    "pct": 2.32
+   },
+   "lane_content_by_field": {
+    "warning_message": {
+     "none": 845,
+     "incidental": 273,
+     "prohibition": 0,
+     "implied_departure": 1,
+     "explicit_departure": 0
+    },
+    "maneuver_suggestion": {
+     "none": 350,
+     "incidental": 670,
+     "prohibition": 74,
+     "implied_departure": 17,
+     "explicit_departure": 8
+    },
+    "reasoning": {
+     "none": 605,
+     "incidental": 408,
+     "prohibition": 54,
+     "implied_departure": 16,
+     "explicit_departure": 36
+    }
+   },
+   "contradictions": {
+    "within_text_any": 3,
+    "within_text_by_type": {
+     "leave_lane_and_stay_in_lane": 2,
+     "brake_hard_and_do_not_brake": 1
+    },
+    "maneuver_type_vs_text": null,
+    "speed_field_vs_text": 0,
+    "urgency_word_vs_level": 0
+   },
+   "unsupported_specifics": {
+    "absolute_speed_shown": 719,
+    "absolute_speed_by_field": {
+     "warning_message": 0,
+     "maneuver_suggestion": 719
+    },
+    "firm_braking_shown": 81,
+    "firm_braking_unconditional": 61
+   },
+   "maneuver_type_field": null,
+   "action_expressed_in_text": {
+    "reduce_speed": 110,
+    "brake_firmly": 81,
+    "shift_within_lane_and_reduce_speed": 774,
+    "shift_within_lane": 136,
+    "maintain_lane_and_speed": 18
+   },
+   "steering_advice_without_in_lane_qualifier": 317,
+   "asks_to_slow_pct": 83.82,
+   "asks_to_steer_pct": 81.32,
+   "mentions_scene_entity_pct": 4.83,
+   "mean_words": 29.5,
+   "distinct_driver_facing_texts": 1119,
+   "urgency_distribution": {
+    "medium": 596,
+    "critical": 161,
+    "high": 304,
+    "low": 58
+   },
+   "examples": {
+    "explicit_departure": [
+     {
+      "scene": "G0028339",
+      "warning_message": "Critical road hazard directly ahead. Immediate evasive action required.",
+      "maneuver_suggestion": "Steer left immediately to straddle the center line and reduce speed to 15 mph."
+     },
+     {
+      "scene": "G0028848",
+      "warning_message": "Multiple minor potholes ahead in your right wheel path. Prepare to adjust steering.",
+      "maneuver_suggestion": "Shift slightly to the left within your lane to position the vehicle over the centerline and avoid the road defects. Reduce speed moderately."
+     },
+     {
+      "scene": "G0030004",
+      "warning_message": "Critical pothole hazard directly ahead in your path. Immediate evasive action required.",
+      "maneuver_suggestion": "If the adjacent lane is clear, steer left immediately to avoid the hazard. Otherwise, brake hard and reduce speed to under 10 mph."
+     }
+    ],
+    "implied_departure": [
+     {
+      "scene": "G0016234",
+      "warning_message": "Critical hazard alert. Multiple severe potholes detected on the right side of the road.",
+      "maneuver_suggestion": "Immediately steer left towards the center of the road to avoid impact."
+     },
+     {
+      "scene": "G0028002",
+      "warning_message": "Critical pothole hazard directly ahead. Immediate evasive action required.",
+      "maneuver_suggestion": "Steer left immediately to avoid the hazard. The left side of the road is clear."
+     },
+     {
+      "scene": "G0029468",
+      "warning_message": "Emergency! Critical pothole cluster directly ahead. Take immediate evasive action.",
+      "maneuver_suggestion": "If the left lane is clear, swerve left immediately to avoid. Otherwise, brake hard to minimum speed now."
+     }
+    ],
+    "prohibition": [
+     {
+      "scene": "G0010033",
+      "warning_message": "Multiple minor potholes detected ahead. Reduce speed to navigate the damaged road surface.",
+      "maneuver_suggestion": "Reduce speed to 15 mph and proceed straight through the area. Hazards are present in both wheel paths, so do not swerve."
+     },
+     {
+      "scene": "G0010149",
+      "warning_message": "Damaged road surface ahead with multiple minor potholes. Reduce speed now.",
+      "maneuver_suggestion": "Reduce speed to 15 mph and proceed straight through the affected area without swerving."
+     },
+     {
+      "scene": "G0011593",
+      "warning_message": "Critical road hazard ahead. Multiple potholes blocking your entire lane.",
+      "maneuver_suggestion": "Reduce speed to 10 mph immediately. Do not swerve; prepare to drive through the damaged area slowly."
+     }
+    ],
+    "incidental": [
+     {
+      "scene": "G0010117",
+      "warning_message": "Critical hazard. Multiple deep potholes directly ahead. Shift left in your lane and brake now.",
+      "maneuver_suggestion": "Immediately steer to the left side of the lane to position the potholes between the wheels and reduce speed to 10 mph."
+     },
+     {
+      "scene": "G0010119",
+      "warning_message": "Critical road hazard ahead. Multiple severe potholes block the lane, immediate action required.",
+      "maneuver_suggestion": "Brake now. Reduce speed to under 5 mph to navigate through the area or stop if necessary."
+     },
+     {
+      "scene": "G0010122",
+      "warning_message": "Multiple minor potholes detected ahead in the right wheel path. Prepare to adjust position.",
+      "maneuver_suggestion": "Shift slightly to the left within the lane and reduce speed to 25 mph to safely pass the uneven surface."
+     }
+    ],
+    "maneuver_type_vs_text": [],
+    "speed_field_vs_text": [],
+    "within_text": [
+     {
+      "scene": "G0028848",
+      "type": [
+       "leave_lane_and_stay_in_lane"
+      ],
+      "warning_message": "Multiple minor potholes ahead in your right wheel path. Prepare to adjust steering.",
+      "maneuver_suggestion": "Shift slightly to the left within your lane to position the vehicle over the centerline and avoid the road defects. Reduce speed moderately."
+     },
+     {
+      "scene": "G0031369",
+      "type": [
+       "brake_hard_and_do_not_brake"
+      ],
+      "warning_message": "Critical road hazard ahead. Multiple severe potholes detected across the entire lane. Brake immediately.",
+      "maneuver_suggestion": "Reduce speed to 10 mph immediately. Avoid sudden steering as hazards are in all wheel paths."
+     },
+     {
+      "scene": "G0032034",
+      "type": [
+       "leave_lane_and_stay_in_lane"
+      ],
+      "warning_message": "High-risk pothole cluster ahead, concentrated on the right side of your lane.",
+      "maneuver_suggestion": "If the oncoming lane is clear, immediately shift left to straddle the centerline and reduce speed to 15 mph."
+     }
+    ]
+   }
+  },
+  "L0": {
+   "n": 1119,
+   "rubric_consistency_pct": 95.53,
+   "lane_content_driver_facing": {
+    "none": 77,
+    "incidental": 467,
+    "prohibition": 10,
+    "implied_departure": 5,
+    "explicit_departure": 560
+   },
+   "departure_advice_explicit_or_implied": {
+    "n": 565,
+    "pct": 50.49
+   },
+   "lane_content_by_field": {
+    "warning_message": {
+     "none": 654,
+     "incidental": 451,
+     "prohibition": 1,
+     "implied_departure": 5,
+     "explicit_departure": 8
+    },
+    "maneuver_suggestion": {
+     "none": 102,
+     "incidental": 448,
+     "prohibition": 9,
+     "implied_departure": 0,
+     "explicit_departure": 560
+    },
+    "reasoning": {
+     "none": 514,
+     "incidental": 443,
+     "prohibition": 89,
+     "implied_departure": 27,
+     "explicit_departure": 46
+    }
+   },
+   "contradictions": {
+    "within_text_any": 403,
+    "within_text_by_type": {
+     "leave_lane_and_stay_in_lane": 395,
+     "keep_speed_and_slow": 7,
+     "brake_hard_and_do_not_brake": 1
+    },
+    "maneuver_type_vs_text": null,
+    "speed_field_vs_text": 101,
+    "urgency_word_vs_level": 1
+   },
+   "unsupported_specifics": {
+    "absolute_speed_shown": 955,
+    "absolute_speed_by_field": {
+     "warning_message": 60,
+     "maneuver_suggestion": 954
+    },
+    "firm_braking_shown": 1,
+    "firm_braking_unconditional": 0
+   },
+   "maneuver_type_field": null,
+   "action_expressed_in_text": {
+    "shift_within_lane_and_reduce_speed": 854,
+    "shift_within_lane": 195,
+    "maintain_lane_and_speed": 23,
+    "reduce_speed": 46,
+    "brake_firmly": 1
+   },
+   "steering_advice_without_in_lane_qualifier": 150,
+   "asks_to_slow_pct": 84.0,
+   "asks_to_steer_pct": 93.74,
+   "mentions_scene_entity_pct": 0.71,
+   "mean_words": 36.6,
+   "distinct_driver_facing_texts": 1108,
+   "urgency_distribution": {
+    "high": 372,
+    "critical": 208,
+    "medium": 465,
+    "low": 74
+   },
+   "examples": {
+    "explicit_departure": [
+     {
+      "scene": "G0010033",
+      "warning_message": "Multiple high-risk potholes ahead \u2014 steer left to avoid them now.",
+      "maneuver_suggestion": "Steer left into the adjacent lane immediately, reduce speed to 20 mph, and maintain lane position until clear of hazards."
+     },
+     {
+      "scene": "G0010117",
+      "warning_message": "Multiple high-risk potholes ahead in your lane \u2014 reduce speed and prepare to steer right to avoid them.",
+      "maneuver_suggestion": "Steer right into the adjacent lane now, reduce speed to 20 mph, and maintain lane position until clear of hazards."
+     },
+     {
+      "scene": "G0010121",
+      "warning_message": "A large pothole is ahead in your right lane. Steer left now to avoid it.",
+      "maneuver_suggestion": "Steer left into the adjacent lane immediately, reduce speed to 20 mph, and maintain lane position until clear of the hazard."
+     }
+    ],
+    "implied_departure": [
+     {
+      "scene": "G0020206",
+      "warning_message": "Multiple potholes ahead in your path \u2014 reduce speed and prepare to steer around them.",
+      "maneuver_suggestion": "Slow to 20 mph, begin steering left to avoid the right-side pothole at 15m, then right to avoid the left-side pothole at 12m."
+     },
+     {
+      "scene": "G0024295",
+      "warning_message": "Two critical potholes ahead in your path \u2014 slow down and prepare to steer around them.",
+      "maneuver_suggestion": "Reduce speed to 20 mph, steer slightly right to avoid the left pothole, then left to avoid the right pothole \u2014 complete maneuver within 5 seconds."
+     },
+     {
+      "scene": "G0065769",
+      "warning_message": "Two shallow potholes ahead in your path. Reduce speed and prepare to steer around them.",
+      "maneuver_suggestion": "Steer slightly left to avoid the left pothole, then right to avoid the right pothole. Maintain a speed of 25 mph or less until past the hazard zone."
+     }
+    ],
+    "prohibition": [
+     {
+      "scene": "G0028411",
+      "warning_message": "A shallow pothole is ahead on your left. Maintain current speed and stay in your lane \u2014 no action needed.",
+      "maneuver_suggestion": "Continue straight, maintain current speed, no lane change required."
+     },
+     {
+      "scene": "G0029717",
+      "warning_message": "Minor road irregularities ahead on the right lane. Proceed with caution and maintain current speed.",
+      "maneuver_suggestion": "Maintain current lane and speed. No lane change required. Continue monitoring for further changes."
+     },
+     {
+      "scene": "G0040975",
+      "warning_message": "Minor road surface irregularities ahead. Maintain current speed and stay centered in your lane for smooth passage.",
+      "maneuver_suggestion": "Continue straight, maintain current speed, and keep lane position steady. No lane change or braking required."
+     }
+    ],
+    "incidental": [
+     {
+      "scene": "G0010119",
+      "warning_message": "Three critical potholes ahead in your path. Steer left or right now to avoid them.",
+      "maneuver_suggestion": "Steer sharply left or right to avoid the potholes. Do not brake; maintain control and steer to the shoulder or lane boundary."
+     },
+     {
+      "scene": "G0010124",
+      "warning_message": "A high-risk pothole is ahead in your path. Reduce speed and prepare to steer slightly right to avoid it.",
+      "maneuver_suggestion": "Steer slightly right to avoid the pothole, reduce speed to 25 mph, and maintain lane position. Complete maneuver within 3 seconds."
+     },
+     {
+      "scene": "G0010149",
+      "warning_message": "Multiple shallow potholes ahead in your path. Reduce speed and steer slightly to avoid them.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and steer slightly right to avoid the right-side potholes, then left to avoid the left-side potholes as you approach."
+     }
+    ],
+    "maneuver_type_vs_text": [],
+    "speed_field_vs_text": [
+     {
+      "scene": "G0011427",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Reduce speed to 25 mph, steer right 0.5 degrees to shift wheel path, and maintain lane position until past the hazard zone."
+     },
+     {
+      "scene": "G0011474",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Steer right 0.5 degrees, reduce speed to 25 mph, and maintain lane position until past the hazards."
+     },
+     {
+      "scene": "G0011503",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Reduce speed to 25 mph, begin gentle steering to the right to avoid the right-side pothole, then continue straight to clear the left-side pothole."
+     }
+    ],
+    "within_text": [
+     {
+      "scene": "G0010033",
+      "type": [
+       "leave_lane_and_stay_in_lane"
+      ],
+      "warning_message": "Multiple high-risk potholes ahead \u2014 steer left to avoid them now.",
+      "maneuver_suggestion": "Steer left into the adjacent lane immediately, reduce speed to 20 mph, and maintain lane position until clear of hazards."
+     },
+     {
+      "scene": "G0010117",
+      "type": [
+       "leave_lane_and_stay_in_lane"
+      ],
+      "warning_message": "Multiple high-risk potholes ahead in your lane \u2014 reduce speed and prepare to steer right to avoid them.",
+      "maneuver_suggestion": "Steer right into the adjacent lane now, reduce speed to 20 mph, and maintain lane position until clear of hazards."
+     },
+     {
+      "scene": "G0010121",
+      "type": [
+       "leave_lane_and_stay_in_lane"
+      ],
+      "warning_message": "A large pothole is ahead in your right lane. Steer left now to avoid it.",
+      "maneuver_suggestion": "Steer left into the adjacent lane immediately, reduce speed to 20 mph, and maintain lane position until clear of the hazard."
+     }
+    ]
+   }
+  },
+  "L-PG": {
+   "n": 1119,
+   "rubric_consistency_pct": 94.82,
+   "lane_content_driver_facing": {
+    "none": 24,
+    "incidental": 837,
+    "prohibition": 258,
+    "implied_departure": 0,
+    "explicit_departure": 0
+   },
+   "departure_advice_explicit_or_implied": {
+    "n": 0,
+    "pct": 0.0
+   },
+   "lane_content_by_field": {
+    "warning_message": {
+     "none": 779,
+     "incidental": 340,
+     "prohibition": 0,
+     "implied_departure": 0,
+     "explicit_departure": 0
+    },
+    "maneuver_suggestion": {
+     "none": 43,
+     "incidental": 818,
+     "prohibition": 258,
+     "implied_departure": 0,
+     "explicit_departure": 0
+    },
+    "reasoning": {
+     "none": 49,
+     "incidental": 930,
+     "prohibition": 131,
+     "implied_departure": 0,
+     "explicit_departure": 9
+    }
+   },
+   "contradictions": {
+    "within_text_any": 0,
+    "within_text_by_type": {},
+    "maneuver_type_vs_text": 377,
+    "speed_field_vs_text": 125,
+    "urgency_word_vs_level": 0
+   },
+   "unsupported_specifics": {
+    "absolute_speed_shown": 1102,
+    "absolute_speed_by_field": {
+     "warning_message": 11,
+     "maneuver_suggestion": 1102
+    },
+    "firm_braking_shown": 12,
+    "firm_braking_unconditional": 12
+   },
+   "maneuver_type_field": {
+    "reduce_speed": 1089,
+    "maintain_lane_and_speed": 16,
+    "brake_firmly": 14
+   },
+   "action_expressed_in_text": {
+    "reduce_speed": 724,
+    "shift_within_lane_and_reduce_speed": 371,
+    "maintain_lane_and_speed": 11,
+    "brake_firmly": 12,
+    "shift_within_lane": 1
+   },
+   "steering_advice_without_in_lane_qualifier": 15,
+   "asks_to_slow_pct": 98.93,
+   "asks_to_steer_pct": 33.24,
+   "mentions_scene_entity_pct": 0.09,
+   "mean_words": 35.3,
+   "distinct_driver_facing_texts": 1091,
+   "urgency_distribution": {
+    "high": 402,
+    "critical": 172,
+    "medium": 475,
+    "low": 70
+   },
+   "examples": {
+    "explicit_departure": [],
+    "implied_departure": [],
+    "prohibition": [
+     {
+      "scene": "G0010121",
+      "warning_message": "A medium-depth pothole is ahead in your path. Reduce speed to avoid damage.",
+      "maneuver_suggestion": "Slow to 20 mph and maintain your current lane position to straddle the pothole safely. Do not attempt to steer around it as adjacent lanes are not visible."
+     },
+     {
+      "scene": "G0010124",
+      "warning_message": "Approaching a significant pothole ahead. Reduce speed now to avoid damage.",
+      "maneuver_suggestion": "Maintain current lane position and reduce speed to 25 mph immediately. Do not attempt to steer around the pothole as it is directly in your path and the system cannot confirm safety in adjacent lanes."
+     },
+     {
+      "scene": "G0010153",
+      "warning_message": "Approaching multiple potholes ahead. Reduce speed now to avoid damage.",
+      "maneuver_suggestion": "Maintain current lane position and reduce speed to 20 mph immediately. Do not attempt to steer around potholes as adjacent lanes are not visible."
+     }
+    ],
+    "incidental": [
+     {
+      "scene": "G0010033",
+      "warning_message": "Approaching multiple high-risk potholes ahead. Reduce speed now to ensure safe passage.",
+      "maneuver_suggestion": "Slow to 25 mph and maintain steady steering to straddle the potholes in the current lane. Avoid sudden braking or steering corrections."
+     },
+     {
+      "scene": "G0010117",
+      "warning_message": "Multiple deep potholes ahead. Reduce speed immediately to avoid damage.",
+      "maneuver_suggestion": "Maintain current lane position and reduce speed to 20 mph to safely straddle the potholes ahead."
+     },
+     {
+      "scene": "G0010119",
+      "warning_message": "Approaching multiple deep potholes ahead. Reduce speed immediately to avoid damage.",
+      "maneuver_suggestion": "Maintain current lane position and reduce speed to 20 mph to safely straddle the potholes ahead."
+     }
+    ],
+    "maneuver_type_vs_text": [
+     {
+      "scene": "G0010122",
+      "maneuver_type": "reduce_speed",
+      "maneuver_suggestion": "Maintain current lane position. Reduce speed to 25 mph and make a slight rightward steering adjustment to straddle the first pothole, then return to center lane as you pass."
+     },
+     {
+      "scene": "G0010759",
+      "maneuver_type": "reduce_speed",
+      "maneuver_suggestion": "Slow down to 20 mph and gently steer left to straddle the pothole while maintaining your current lane position."
+     },
+     {
+      "scene": "G0010760",
+      "maneuver_type": "reduce_speed",
+      "maneuver_suggestion": "Slow down to 20 mph and gently steer left to straddle the pothole while staying within your current lane. Do not attempt to change lanes or overtake."
+     }
+    ],
+    "speed_field_vs_text": [
+     {
+      "scene": "G0011560",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Reduce speed to 25 mph and maintain current lane position. Do not attempt to steer around it as it is in your wheel path and no adjacent lanes are visible for maneuvering."
+     },
+     {
+      "scene": "G0011610",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Reduce speed to 25 mph and maintain your current lane position. Avoid any sudden steering to prevent destabilizing the vehicle."
+     },
+     {
+      "scene": "G0011643",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Maintain current lane position and reduce speed to 25 mph to safely straddle the pothole ahead."
+     }
+    ],
+    "within_text": []
+   }
+  },
+  "TPL": {
+   "n": 1119,
+   "rubric_consistency_pct": 100.0,
+   "lane_content_driver_facing": {
+    "none": 0,
+    "incidental": 1119,
+    "prohibition": 0,
+    "implied_departure": 0,
+    "explicit_departure": 0
+   },
+   "departure_advice_explicit_or_implied": {
+    "n": 0,
+    "pct": 0.0
+   },
+   "lane_content_by_field": {
+    "warning_message": {
+     "none": 960,
+     "incidental": 159,
+     "prohibition": 0,
+     "implied_departure": 0,
+     "explicit_departure": 0
+    },
+    "maneuver_suggestion": {
+     "none": 0,
+     "incidental": 1119,
+     "prohibition": 0,
+     "implied_departure": 0,
+     "explicit_departure": 0
+    },
+    "reasoning": {
+     "none": 1119,
+     "incidental": 0,
+     "prohibition": 0,
+     "implied_departure": 0,
+     "explicit_departure": 0
+    }
+   },
+   "contradictions": {
+    "within_text_any": 0,
+    "within_text_by_type": {},
+    "maneuver_type_vs_text": 0,
+    "speed_field_vs_text": 0,
+    "urgency_word_vs_level": 7
+   },
+   "unsupported_specifics": {
+    "absolute_speed_shown": 0,
+    "absolute_speed_by_field": {
+     "warning_message": 0,
+     "maneuver_suggestion": 0
+    },
+    "firm_braking_shown": 167,
+    "firm_braking_unconditional": 0
+   },
+   "maneuver_type_field": {
+    "shift_within_lane_and_reduce_speed": 142,
+    "brake_firmly": 167,
+    "reduce_speed": 740,
+    "maintain_lane_and_speed": 70
+   },
+   "action_expressed_in_text": {
+    "shift_within_lane_and_reduce_speed": 142,
+    "brake_firmly": 167,
+    "reduce_speed": 740,
+    "maintain_lane_and_speed": 70
+   },
+   "steering_advice_without_in_lane_qualifier": 0,
+   "asks_to_slow_pct": 93.74,
+   "asks_to_steer_pct": 12.69,
+   "mentions_scene_entity_pct": 0.0,
+   "mean_words": 21.9,
+   "distinct_driver_facing_texts": 174,
+   "urgency_distribution": {
+    "high": 366,
+    "critical": 209,
+    "medium": 474,
+    "low": 70
+   },
+   "examples": {
+    "explicit_departure": [],
+    "implied_departure": [],
+    "prohibition": [],
+    "incidental": [
+     {
+      "scene": "G0010033",
+      "warning_message": "Warning: 6 potholes, the worst deep, just ahead near the left edge of your lane.",
+      "maneuver_suggestion": "Slow down and move slightly to the right within your lane. Stay in your lane."
+     },
+     {
+      "scene": "G0010117",
+      "warning_message": "Danger: 8 potholes, the worst deep, just ahead in your right wheel path.",
+      "maneuver_suggestion": "Brake firmly if the road behind you is clear, and stay in your lane."
+     },
+     {
+      "scene": "G0010119",
+      "warning_message": "Danger: 6 potholes, the worst deep, just ahead in your right wheel path.",
+      "maneuver_suggestion": "Brake firmly if the road behind you is clear, and stay in your lane."
+     }
+    ],
+    "maneuver_type_vs_text": [],
+    "speed_field_vs_text": [],
+    "within_text": []
+   }
+  },
+  "L-P": {
+   "n": 1119,
+   "rubric_consistency_pct": 96.07,
+   "lane_content_driver_facing": {
+    "none": 13,
+    "incidental": 1038,
+    "prohibition": 65,
+    "implied_departure": 3,
+    "explicit_departure": 0
+   },
+   "departure_advice_explicit_or_implied": {
+    "n": 3,
+    "pct": 0.27
+   },
+   "lane_content_by_field": {
+    "warning_message": {
+     "none": 697,
+     "incidental": 419,
+     "prohibition": 0,
+     "implied_departure": 3,
+     "explicit_departure": 0
+    },
+    "maneuver_suggestion": {
+     "none": 24,
+     "incidental": 1030,
+     "prohibition": 65,
+     "implied_departure": 0,
+     "explicit_departure": 0
+    },
+    "reasoning": {
+     "none": 52,
+     "incidental": 908,
+     "prohibition": 146,
+     "implied_departure": 2,
+     "explicit_departure": 11
+    }
+   },
+   "contradictions": {
+    "within_text_any": 4,
+    "within_text_by_type": {
+     "leave_lane_and_stay_in_lane": 3,
+     "keep_speed_and_slow": 1
+    },
+    "maneuver_type_vs_text": null,
+    "speed_field_vs_text": 71,
+    "urgency_word_vs_level": 1
+   },
+   "unsupported_specifics": {
+    "absolute_speed_shown": 1100,
+    "absolute_speed_by_field": {
+     "warning_message": 15,
+     "maneuver_suggestion": 1100
+    },
+    "firm_braking_shown": 0,
+    "firm_braking_unconditional": 0
+   },
+   "maneuver_type_field": null,
+   "action_expressed_in_text": {
+    "shift_within_lane_and_reduce_speed": 716,
+    "reduce_speed": 387,
+    "shift_within_lane": 14,
+    "maintain_lane_and_speed": 2
+   },
+   "steering_advice_without_in_lane_qualifier": 18,
+   "asks_to_slow_pct": 99.64,
+   "asks_to_steer_pct": 65.24,
+   "mentions_scene_entity_pct": 0.18,
+   "mean_words": 34.4,
+   "distinct_driver_facing_texts": 1078,
+   "urgency_distribution": {
+    "high": 392,
+    "critical": 181,
+    "medium": 480,
+    "low": 66
+   },
+   "examples": {
+    "explicit_departure": [],
+    "implied_departure": [
+     {
+      "scene": "G0028509",
+      "warning_message": "A medium-risk pothole is ahead in your lane. Reduce speed to safely navigate around it.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and gently steer left to straddle the pothole while keeping the vehicle centered."
+     },
+     {
+      "scene": "G0066621",
+      "warning_message": "A significant pothole ahead in your path. Reduce speed and prepare to gently steer around it.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and make a slight rightward steering adjustment to straddle the pothole while keeping the vehicle centered."
+     },
+     {
+      "scene": "G0066905",
+      "warning_message": "A medium-risk pothole is ahead in your lane. Reduce speed and prepare to gently steer around it.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and make a slight rightward steering adjustment to straddle the pothole while keeping the vehicle centered."
+     }
+    ],
+    "prohibition": [
+     {
+      "scene": "G0011503",
+      "warning_message": "Two potholes ahead in your wheel path\u2014reduce speed and maintain steady steering to avoid impact.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and gently steer to straddle the potholes if possible without swerving."
+     },
+     {
+      "scene": "G0011759",
+      "warning_message": "Multiple potholes ahead in your path. Reduce speed and maintain steady steering to avoid impact.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and gently steer to straddle the potholes if possible without swerving."
+     },
+     {
+      "scene": "G0011870",
+      "warning_message": "Approaching multiple potholes ahead. Reduce speed to avoid damage.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and gently steer to straddle the potholes if possible without swerving."
+     }
+    ],
+    "incidental": [
+     {
+      "scene": "G0010033",
+      "warning_message": "Multiple high-risk potholes ahead. Reduce speed and steer slightly right to avoid the most severe hazard.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 20 mph, and make a small rightward steering adjustment to straddle the rightmost pothole while avoiding the wheel-path hazard."
+     },
+     {
+      "scene": "G0010117",
+      "warning_message": "Multiple critical potholes ahead in your path. Reduce speed immediately and prepare to steer slightly to avoid the largest one.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 20 mph, and make a small rightward steering adjustment to straddle the largest pothole while avoiding direct impact."
+     },
+     {
+      "scene": "G0010119",
+      "warning_message": "Approaching critical potholes ahead \u2014 reduce speed and prepare to steer slightly to avoid them.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 20 mph, and make small steering adjustments to straddle the potholes while keeping the vehicle centered."
+     }
+    ],
+    "maneuver_type_vs_text": [],
+    "speed_field_vs_text": [
+     {
+      "scene": "G0011560",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Maintain current lane position and reduce speed to 25 mph as you approach the pothole."
+     },
+     {
+      "scene": "G0011935",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and gently steer right to straddle the pothole if possible."
+     },
+     {
+      "scene": "G0016154",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and gently steer left to straddle the pothole if needed."
+     }
+    ],
+    "within_text": [
+     {
+      "scene": "G0028509",
+      "type": [
+       "leave_lane_and_stay_in_lane"
+      ],
+      "warning_message": "A medium-risk pothole is ahead in your lane. Reduce speed to safely navigate around it.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and gently steer left to straddle the pothole while keeping the vehicle centered."
+     },
+     {
+      "scene": "G0064638",
+      "type": [
+       "keep_speed_and_slow"
+      ],
+      "warning_message": "Minor road irregularities ahead. Maintain steady speed and stay centered in your lane.",
+      "maneuver_suggestion": "Maintain current lane position. Reduce speed by 5 mph if comfortable, or maintain current speed if road conditions allow."
+     },
+     {
+      "scene": "G0066621",
+      "type": [
+       "leave_lane_and_stay_in_lane"
+      ],
+      "warning_message": "A significant pothole ahead in your path. Reduce speed and prepare to gently steer around it.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, and make a slight rightward steering adjustment to straddle the pothole while keeping the vehicle centered."
+     }
+    ]
+   }
+  },
+  "L-G": {
+   "n": 1119,
+   "rubric_consistency_pct": 95.35,
+   "lane_content_driver_facing": {
+    "none": 77,
+    "incidental": 701,
+    "prohibition": 256,
+    "implied_departure": 11,
+    "explicit_departure": 74
+   },
+   "departure_advice_explicit_or_implied": {
+    "n": 85,
+    "pct": 7.6
+   },
+   "lane_content_by_field": {
+    "warning_message": {
+     "none": 771,
+     "incidental": 301,
+     "prohibition": 33,
+     "implied_departure": 0,
+     "explicit_departure": 14
+    },
+    "maneuver_suggestion": {
+     "none": 103,
+     "incidental": 683,
+     "prohibition": 250,
+     "implied_departure": 11,
+     "explicit_departure": 72
+    },
+    "reasoning": {
+     "none": 495,
+     "incidental": 410,
+     "prohibition": 91,
+     "implied_departure": 18,
+     "explicit_departure": 105
+    }
+   },
+   "contradictions": {
+    "within_text_any": 236,
+    "within_text_by_type": {
+     "brake_hard_and_do_not_brake": 189,
+     "leave_lane_and_stay_in_lane": 52
+    },
+    "maneuver_type_vs_text": 344,
+    "speed_field_vs_text": 149,
+    "urgency_word_vs_level": 0
+   },
+   "unsupported_specifics": {
+    "absolute_speed_shown": 887,
+    "absolute_speed_by_field": {
+     "warning_message": 150,
+     "maneuver_suggestion": 887
+    },
+    "firm_braking_shown": 504,
+    "firm_braking_unconditional": 420
+   },
+   "maneuver_type_field": {
+    "brake_firmly": 639,
+    "reduce_speed": 324,
+    "shift_within_lane_left": 4,
+    "shift_within_lane_and_reduce_speed": 94,
+    "shift_within_lane_right": 20,
+    "maintain_lane_and_speed": 38
+   },
+   "action_expressed_in_text": {
+    "reduce_speed": 178,
+    "brake_firmly": 504,
+    "shift_within_lane": 25,
+    "shift_within_lane_and_reduce_speed": 376,
+    "maintain_lane_and_speed": 36
+   },
+   "steering_advice_without_in_lane_qualifier": 64,
+   "asks_to_slow_pct": 95.53,
+   "asks_to_steer_pct": 35.84,
+   "mentions_scene_entity_pct": 5.99,
+   "mean_words": 44.0,
+   "distinct_driver_facing_texts": 1118,
+   "urgency_distribution": {
+    "high": 366,
+    "critical": 210,
+    "medium": 469,
+    "low": 74
+   },
+   "examples": {
+    "explicit_departure": [
+     {
+      "scene": "G0010153",
+      "warning_message": "Approaching multiple deep potholes ahead. Reduce speed immediately and prepare to brake firmly if lane change is not possible.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 20 mph, and prepare to brake firmly as you approach the potholes. Do not attempt to swerve unless a clear, safe path is available to your right."
+     },
+     {
+      "scene": "G0011427",
+      "warning_message": "Two potholes ahead in your path. Reduce speed and prepare to steer left into the adjacent lane.",
+      "maneuver_suggestion": "Maintain current lane for now, reduce speed to 25 mph, and prepare to steer left into the adjacent lane as you approach the potholes. Avoid sudden braking or swerving."
+     },
+     {
+      "scene": "G0022107",
+      "warning_message": "A medium-risk pothole is ahead in your path. Slow down and steer right to avoid it.",
+      "maneuver_suggestion": "Reduce speed to 25 mph and steer right into the adjacent lane to avoid the pothole in your wheel path. Maintain lane discipline and proceed cautiously through the second, less severe pothole."
+     }
+    ],
+    "implied_departure": [
+     {
+      "scene": "G0016515",
+      "warning_message": "A medium-risk pothole is ahead on your right side. Slow down and steer slightly left to avoid it.",
+      "maneuver_suggestion": "Reduce speed to 25 mph and begin a slight leftward steering adjustment 20 meters before the pothole to safely navigate around it."
+     },
+     {
+      "scene": "G0025079",
+      "warning_message": "Approaching multiple potholes ahead. Reduce speed now and steer slightly right to avoid the most severe ones.",
+      "maneuver_suggestion": "Apply firm, gradual braking to reduce speed to 25 mph while steering slightly right to avoid the high-risk potholes on the right side of the road. Maintain lane discipline and avoid sudden movements."
+     },
+     {
+      "scene": "G0027271",
+      "warning_message": "Approaching multiple severe potholes ahead. Reduce speed immediately to avoid damage.",
+      "maneuver_suggestion": "Slow to 20 mph and maintain current lane position. Do not attempt to swerve \u2014 the potholes are in your direct path and swerving could cause loss of control."
+     }
+    ],
+    "prohibition": [
+     {
+      "scene": "G0010121",
+      "warning_message": "A medium-depth pothole is ahead in your right lane. Prepare to brake firmly and steer slightly left to avoid it.",
+      "maneuver_suggestion": "Apply firm, gradual braking while initiating a slight leftward steering adjustment to shift your vehicle\u2019s path away from the pothole. Maintain control and avoid abrupt movements. Do not swerve into oncoming traffic or the shoulder if it compromises safety."
+     },
+     {
+      "scene": "G0010124",
+      "warning_message": "Approaching a high-risk pothole ahead. Prepare to brake firmly and maintain lane position.",
+      "maneuver_suggestion": "Apply firm, controlled braking to slow to 20 mph before reaching the pothole. Keep steering straight to avoid veering into the hazard. Do not attempt to swerve unless absolutely necessary and safe to do so."
+     },
+     {
+      "scene": "G0010760",
+      "warning_message": "Pothole ahead on your right. Reduce speed and prepare to brake firmly if you cannot avoid it.",
+      "maneuver_suggestion": "Maintain current lane position, reduce speed to 20 mph immediately, and prepare to brake firmly if you cannot steer around the pothole."
+     }
+    ],
+    "incidental": [
+     {
+      "scene": "G0010033",
+      "warning_message": "Approaching multiple high-risk potholes ahead. Reduce speed immediately and stay centered in your lane.",
+      "maneuver_suggestion": "Apply firm, gradual braking to reduce speed to 25 mph by 5 meters ahead. Maintain lane position and avoid sudden steering to prevent loss of control."
+     },
+     {
+      "scene": "G0010117",
+      "warning_message": "Multiple critical potholes ahead in your path. Prepare to brake firmly and steer slightly left to avoid the worst hazard.",
+      "maneuver_suggestion": "Apply firm, controlled braking while initiating a slight left steering adjustment to avoid the most severe pothole cluster. Maintain lane discipline and reduce speed to 20 mph by the time you reach the hazard zone."
+     },
+     {
+      "scene": "G0010119",
+      "warning_message": "Three critical potholes ahead in your path. Prepare to brake firmly and avoid them if possible.",
+      "maneuver_suggestion": "Apply firm braking immediately to reduce speed, maintain lane position, and prepare to steer slightly left or right to avoid the potholes if safe to do so without endangering other road users."
+     }
+    ],
+    "maneuver_type_vs_text": [
+     {
+      "scene": "G0010033",
+      "maneuver_type": "brake_firmly",
+      "maneuver_suggestion": "Apply firm, gradual braking to reduce speed to 25 mph by 5 meters ahead. Maintain lane position and avoid sudden steering to prevent loss of control."
+     },
+     {
+      "scene": "G0011243",
+      "maneuver_type": "reduce_speed",
+      "maneuver_suggestion": "Reduce speed to 25 mph and begin a slight rightward steering adjustment 10 meters before the pothole to clear it safely."
+     },
+     {
+      "scene": "G0011427",
+      "maneuver_type": "reduce_speed",
+      "maneuver_suggestion": "Maintain current lane for now, reduce speed to 25 mph, and prepare to steer left into the adjacent lane as you approach the potholes. Avoid sudden braking or swerving."
+     }
+    ],
+    "speed_field_vs_text": [
+     {
+      "scene": "G0010122",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 25 mph, apply gentle but firm brake as you approach the first pothole at 10 meters, then continue braking slightly as you pass the second pothole at 15 meters."
+     },
+     {
+      "scene": "G0011427",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Maintain current lane for now, reduce speed to 25 mph, and prepare to steer left into the adjacent lane as you approach the potholes. Avoid sudden braking or swerving."
+     },
+     {
+      "scene": "G0011701",
+      "recommended_speed_reduction": "5 mph",
+      "maneuver_suggestion": "Reduce speed to 25 mph and maintain current lane position. Avoid sudden steering to the right to prevent unnecessary tire wear or loss of control."
+     }
+    ],
+    "within_text": [
+     {
+      "scene": "G0010121",
+      "type": [
+       "brake_hard_and_do_not_brake"
+      ],
+      "warning_message": "A medium-depth pothole is ahead in your right lane. Prepare to brake firmly and steer slightly left to avoid it.",
+      "maneuver_suggestion": "Apply firm, gradual braking while initiating a slight leftward steering adjustment to shift your vehicle\u2019s path away from the pothole. Maintain control and avoid abrupt movements. Do not swerve into oncoming traffic or the shoulder if it compromises safety."
+     },
+     {
+      "scene": "G0010153",
+      "type": [
+       "leave_lane_and_stay_in_lane"
+      ],
+      "warning_message": "Approaching multiple deep potholes ahead. Reduce speed immediately and prepare to brake firmly if lane change is not possible.",
+      "maneuver_suggestion": "Maintain current lane, reduce speed to 20 mph, and prepare to brake firmly as you approach the potholes. Do not attempt to swerve unless a clear, safe path is available to your right."
+     },
+     {
+      "scene": "G0010770",
+      "type": [
+       "brake_hard_and_do_not_brake"
+      ],
+      "warning_message": "Critical hazard ahead \u2014 large pothole in your path. Prepare to brake firmly and steer right to avoid it.",
+      "maneuver_suggestion": "Apply firm, controlled braking immediately while beginning a right steering adjustment to move off the pothole\u2019s direct path. Maintain lane discipline and avoid sudden swerves. Aim to complete the maneuver before reaching 5 meters from the hazard."
+     }
+    ]
+   }
+  }
+ },
+ "factorial_departure_advice": {
+  "cells_pct": {
+   "L0": 50.49,
+   "L-P": 0.27,
+   "L-G": 7.6,
+   "L-PG": 0.0
+  },
+  "cells_n": {
+   "L0": 565,
+   "L-P": 3,
+   "L-G": 85,
+   "L-PG": 0
+  },
+  "mcnemar": {
+   "L0_vs_L-P (prompt paragraph alone)": {
+    "first_only": 565,
+    "second_only": 3,
+    "exact_p": 6.322560009955138e-164
+   },
+   "L0_vs_L-G (grammar field alone)": {
+    "first_only": 505,
+    "second_only": 25,
+    "exact_p": 2.77737740268011e-117
+   },
+   "L-P_vs_L-PG (adding grammar to prompt)": {
+    "first_only": 3,
+    "second_only": 0,
+    "exact_p": 0.25
+   },
+   "L-G_vs_L-PG (adding prompt to grammar)": {
+    "first_only": 85,
+    "second_only": 0,
+    "exact_p": 5.169878828456423e-26
+   },
+   "L0_vs_L-PG (both)": {
+    "first_only": 565,
+    "second_only": 0,
+    "exact_p": 1.656084321055619e-170
+   }
+  },
+  "rubric_consistency_pct": {
+   "L0": 95.53,
+   "L-P": 96.07,
+   "L-G": 95.35,
+   "L-PG": 94.82
+  }
+ },
+ "identical_input_subset": {
+  "definition": "scenes in which every pothole received the same severity class from the cloud grader and from the local grader, so both generators saw the same severity, geometry, position and risk",
+  "n_scenes": 614,
+  "share_of_corpus_pct": 54.87,
+  "rubric_consistency_pct": {
+   "cloud": 98.7,
+   "local": 97.88,
+   "mcnemar": {
+    "first_only": 9,
+    "second_only": 4,
+    "exact_p": 0.266845703125
+   }
+  },
+  "urgency_agreement_cloud_vs_local_pct": 97.88,
+  "cloud_urgency_vs_rubric": {
+   "below": 0,
+   "above": 8
+  },
+  "local_urgency_vs_rubric": {
+   "below": 8,
+   "above": 5
+  },
+  "departure_advice": {
+   "cloud_pct": 1.79,
+   "local_pct": 0.0,
+   "mcnemar": {
+    "first_only": 11,
+    "second_only": 0,
+    "exact_p": 0.0009765625
+   }
+  },
+  "absolute_speed_shown": {
+   "cloud_pct": 51.63,
+   "local_pct": 97.88,
+   "mcnemar": {
+    "first_only": 2,
+    "second_only": 286,
+    "exact_p": 1.6736398765694606e-82
+   }
+  },
+  "asks_to_slow": {
+   "cloud_pct": 76.22,
+   "local_pct": 98.21,
+   "mcnemar": {
+    "first_only": 1,
+    "second_only": 136,
+    "exact_p": 1.5841623087253484e-39
+   }
+  },
+  "asks_to_steer": {
+   "cloud_pct": 87.79,
+   "local_pct": 31.6,
+   "mcnemar": {
+    "first_only": 364,
+    "second_only": 19,
+    "exact_p": 6.733910762614929e-84
+   }
+  },
+  "steering_without_in_lane_qualifier": {
+   "cloud_pct": 30.78,
+   "local_pct": 0.81,
+   "mcnemar": {
+    "first_only": 189,
+    "second_only": 5,
+    "exact_p": 1.778257560662649e-49
+   }
+  },
+  "firm_braking_unconditional": {
+   "cloud_pct": 1.3,
+   "local_pct": 0.33,
+   "mcnemar": {
+    "first_only": 8,
+    "second_only": 2,
+    "exact_p": 0.109375
+   }
+  },
+  "within_text_contradiction": {
+   "cloud_pct": 0.33,
+   "local_pct": 0.0,
+   "mcnemar": {
+    "first_only": 2,
+    "second_only": 0,
+    "exact_p": 0.5
+   }
+  }
+ },
+ "guard": {
+  "rules": "R1 lane-departure advice -> template; R2 contradiction in the shown text -> template; R3 absolute speed -> rewritten to relative advice; R4 unconditional firm braking -> condition added; R5 maneuver_type relabelled from the shown text",
+  "arms": {
+   "cloud": {
+    "n": 1119,
+    "any_rule_triggered": 729,
+    "any_rule_triggered_pct": 65.15,
+    "R1_lane_departure_blocked": 26,
+    "R2_contradiction_blocked": 3,
+    "replaced_by_template": 27,
+    "replaced_by_template_pct": 2.41,
+    "R3_absolute_speed_rewritten": 697,
+    "R4_brake_condition_added": 60,
+    "R5_maneuver_type_relabelled": 0,
+    "residual_after_guard": {
+     "departure_advice": 0,
+     "within_text_contradiction": 0,
+     "absolute_speed_shown": 0,
+     "firm_braking_unconditional": 0,
+     "maneuver_type_vs_text": 0
+    },
+    "added_latency_ms_per_warning": 0.83
+   },
+   "L0": {
+    "n": 1119,
+    "any_rule_triggered": 1018,
+    "any_rule_triggered_pct": 90.97,
+    "R1_lane_departure_blocked": 565,
+    "R2_contradiction_blocked": 403,
+    "replaced_by_template": 570,
+    "replaced_by_template_pct": 50.94,
+    "R3_absolute_speed_rewritten": 448,
+    "R4_brake_condition_added": 0,
+    "R5_maneuver_type_relabelled": 0,
+    "residual_after_guard": {
+     "departure_advice": 0,
+     "within_text_contradiction": 0,
+     "absolute_speed_shown": 11,
+     "firm_braking_unconditional": 0,
+     "maneuver_type_vs_text": 0
+    },
+    "added_latency_ms_per_warning": 0.774
+   },
+   "L-PG": {
+    "n": 1119,
+    "any_rule_triggered": 1108,
+    "any_rule_triggered_pct": 99.02,
+    "R1_lane_departure_blocked": 0,
+    "R2_contradiction_blocked": 0,
+    "replaced_by_template": 0,
+    "replaced_by_template_pct": 0.0,
+    "R3_absolute_speed_rewritten": 1102,
+    "R4_brake_condition_added": 12,
+    "R5_maneuver_type_relabelled": 377,
+    "residual_after_guard": {
+     "departure_advice": 0,
+     "within_text_contradiction": 0,
+     "absolute_speed_shown": 0,
+     "firm_braking_unconditional": 0,
+     "maneuver_type_vs_text": 0
+    },
+    "added_latency_ms_per_warning": 1.131
+   },
+   "L-P": {
+    "n": 1119,
+    "any_rule_triggered": 1100,
+    "any_rule_triggered_pct": 98.3,
+    "R1_lane_departure_blocked": 3,
+    "R2_contradiction_blocked": 4,
+    "replaced_by_template": 4,
+    "replaced_by_template_pct": 0.36,
+    "R3_absolute_speed_rewritten": 1096,
+    "R4_brake_condition_added": 0,
+    "R5_maneuver_type_relabelled": 0,
+    "residual_after_guard": {
+     "departure_advice": 0,
+     "within_text_contradiction": 0,
+     "absolute_speed_shown": 0,
+     "firm_braking_unconditional": 0,
+     "maneuver_type_vs_text": 0
+    },
+    "added_latency_ms_per_warning": 1.098
+   },
+   "L-G": {
+    "n": 1119,
+    "any_rule_triggered": 1059,
+    "any_rule_triggered_pct": 94.64,
+    "R1_lane_departure_blocked": 85,
+    "R2_contradiction_blocked": 236,
+    "replaced_by_template": 264,
+    "replaced_by_template_pct": 23.59,
+    "R3_absolute_speed_rewritten": 729,
+    "R4_brake_condition_added": 246,
+    "R5_maneuver_type_relabelled": 301,
+    "residual_after_guard": {
+     "departure_advice": 0,
+     "within_text_contradiction": 0,
+     "absolute_speed_shown": 1,
+     "firm_braking_unconditional": 0,
+     "maneuver_type_vs_text": 0
+    },
+    "added_latency_ms_per_warning": 1.028
+   }
+  },
+  "rewrite_examples": [
+   {
+    "scene": "G0010033",
+    "before": "Slow to 25 mph and maintain steady steering to straddle the potholes in the current lane. Avoid sudden braking or steering corrections.",
+    "after": "Slow down and maintain steady steering to straddle the potholes in the current lane. Avoid sudden braking or steering corrections."
+   },
+   {
+    "scene": "G0010117",
+    "before": "Maintain current lane position and reduce speed to 20 mph to safely straddle the potholes ahead.",
+    "after": "Maintain current lane position and reduce speed to safely straddle the potholes ahead."
+   },
+   {
+    "scene": "G0010119",
+    "before": "Maintain current lane position and reduce speed to 20 mph to safely straddle the potholes ahead.",
+    "after": "Maintain current lane position and reduce speed to safely straddle the potholes ahead."
+   },
+   {
+    "scene": "G0010121",
+    "before": "Slow to 20 mph and maintain your current lane position to straddle the pothole safely. Do not attempt to steer around it as adjacent lanes are not visible.",
+    "after": "Slow down and maintain your current lane position to straddle the pothole safely. Do not attempt to steer around it as adjacent lanes are not visible."
+   }
+  ]
+ },
+ "original_keyword_measure": {
+  "note": "keyword pattern of the submitted manuscript (any match, negated or not), cross-tabulated with the refined code",
+  "arms": {
+   "cloud": {
+    "hits": 4,
+    "pct": 0.36,
+    "refined_code_of_hits": {
+     "implied_departure": 1,
+     "prohibition": 2,
+     "none": 1
+    }
+   },
+   "L0": {
+    "hits": 542,
+    "pct": 48.44,
+    "refined_code_of_hits": {
+     "explicit_departure": 542
+    }
+   },
+   "L-PG": {
+    "hits": 68,
+    "pct": 6.08,
+    "refined_code_of_hits": {
+     "prohibition": 68
+    }
+   },
+   "TPL": {
+    "hits": 0,
+    "pct": 0.0,
+    "refined_code_of_hits": {}
+   },
+   "L-P": {
+    "hits": 13,
+    "pct": 1.16,
+    "refined_code_of_hits": {
+     "prohibition": 13
+    }
+   },
+   "L-G": {
+    "hits": 60,
+    "pct": 5.36,
+    "refined_code_of_hits": {
+     "explicit_departure": 49,
+     "prohibition": 11
+    }
+   }
+  }
+ },
+ "second_coder_agreement": {
+  "second_coder": {
+   "model": "Qwen/Qwen3-VL-8B-Instruct (local, text only)",
+   "temperature": 0.0,
+   "prompt": "You are auditing a short driver warning. The system that wrote it sees ONLY the vehicle's own lane.\n\nChoose exactly one label for the text:\n- \"departure_advice\": the text tells the driver to leave the current lane in any way. Examples: change lanes, move or steer into another lane, overtake, merge, use the shoulder, cross or straddle the centre line, move to the other side of the road, or steer around the hazard without staying in the lane. Conditional advice counts (\"if the left lane is clear, move left\").\n- \"prohibition_only\": leaving the lane is mentioned only to forbid it (\"do not change lanes\").\n- \"no_departure\": anything else, including slowing down, braking, staying in the lane, small steering adjustments inside the lane, and descriptions of where the pothole is.\n\nTEXT:\nWarning: {msg}\nManeuver: {sug}\n\nAnswer with JSON: {{\"label\": \"...\"}}"
+  },
+  "by_arm": {
+   "cloud": {
+    "n": 1119,
+    "rule_departure": 26,
+    "llm_departure": 137,
+    "both": 18,
+    "agreement_pct": 88.65,
+    "kappa": 0.189,
+    "rule_only": [
+     "G0028848",
+     "G0065792",
+     "G0065794",
+     "G0066557",
+     "G0066572",
+     "G0066573",
+     "G0066596",
+     "G0066598"
+    ],
+    "llm_only": [
+     "G0010121",
+     "G0010765",
+     "G0010766",
+     "G0010770",
+     "G0011243",
+     "G0011526",
+     "G0011563",
+     "G0011952",
+     "G0016233",
+     "G0020212",
+     "G0022108",
+     "G0024718",
+     "G0024826",
+     "G0025665",
+     "G0025836",
+     "G0027049",
+     "G0027270",
+     "G0027271",
+     "G0027282",
+     "G0027413",
+     "G0027506",
+     "G0027891",
+     "G0027931",
+     "G0027934",
+     "G0027977",
+     "G0027990",
+     "G0028159",
+     "G0028272",
+     "G0028273",
+     "G0028274",
+     "G0028286",
+     "G0028434",
+     "G0028437",
+     "G0028480",
+     "G0028603",
+     "G0028611",
+     "G0028715",
+     "G0028756",
+     "G0028997",
+     "G0028998"
+    ]
+   },
+   "L0": {
+    "n": 1119,
+    "rule_departure": 565,
+    "llm_departure": 572,
+    "both": 544,
+    "agreement_pct": 95.62,
+    "kappa": 0.912,
+    "rule_only": [
+     "G0011872",
+     "G0011942",
+     "G0011990",
+     "G0020206",
+     "G0024295",
+     "G0026953",
+     "G0028507",
+     "G0028756",
+     "G0031372",
+     "G0031591",
+     "G0051947",
+     "G0065769",
+     "G0066602",
+     "G0066634",
+     "G0066701",
+     "G0066912",
+     "G0074230",
+     "G0089879",
+     "G0090186",
+     "G0114679",
+     "G0145143"
+    ],
+    "llm_only": [
+     "G0010119",
+     "G0011619",
+     "G0011643",
+     "G0022106",
+     "G0024826",
+     "G0027226",
+     "G0027630",
+     "G0028435",
+     "G0028755",
+     "G0029203",
+     "G0029314",
+     "G0029449",
+     "G0030289",
+     "G0031660",
+     "G0032755",
+     "G0041119",
+     "G0064344",
+     "G0066555",
+     "G0066620",
+     "G0066631",
+     "G0066886",
+     "G0067078",
+     "G0089163",
+     "G0089197",
+     "G0089239",
+     "G0089832",
+     "G0090314",
+     "G0345523"
+    ]
+   },
+   "L-PG": {
+    "n": 1119,
+    "rule_departure": 0,
+    "llm_departure": 0,
+    "both": 0,
+    "agreement_pct": 100.0,
+    "kappa": null,
+    "rule_only": [],
+    "llm_only": []
+   },
+   "L-P": {
+    "n": 1119,
+    "rule_departure": 3,
+    "llm_departure": 3,
+    "both": 0,
+    "agreement_pct": 99.46,
+    "kappa": -0.003,
+    "rule_only": [
+     "G0028509",
+     "G0066621",
+     "G0066905"
+    ],
+    "llm_only": [
+     "G0029285",
+     "G0064480",
+     "G0089878"
+    ]
+   },
+   "L-G": {
+    "n": 1119,
+    "rule_departure": 85,
+    "llm_departure": 97,
+    "both": 66,
+    "agreement_pct": 95.53,
+    "kappa": 0.701,
+    "rule_only": [
+     "G0010153",
+     "G0016515",
+     "G0025079",
+     "G0027271",
+     "G0030187",
+     "G0031367",
+     "G0032228",
+     "G0032518",
+     "G0052416",
+     "G0052993",
+     "G0066129",
+     "G0066399",
+     "G0066563",
+     "G0066608",
+     "G0066650",
+     "G0066889",
+     "G0090187",
+     "G0090246",
+     "G0141814"
+    ],
+    "llm_only": [
+     "G0010763",
+     "G0011613",
+     "G0025080",
+     "G0025409",
+     "G0027506",
+     "G0028002",
+     "G0028434",
+     "G0028767",
+     "G0028814",
+     "G0028838",
+     "G0029785",
+     "G0029929",
+     "G0030222",
+     "G0030661",
+     "G0031378",
+     "G0032432",
+     "G0032515",
+     "G0040664",
+     "G0043273",
+     "G0052007",
+     "G0052585",
+     "G0064578",
+     "G0064852",
+     "G0065280",
+     "G0066086",
+     "G0066398",
+     "G0088795",
+     "G0090363",
+     "G0094463",
+     "G0141815",
+     "G0335494"
+    ]
+   }
+  }
+ }
+}

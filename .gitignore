@@ -20,6 +20,8 @@ results/
 outputs/
 # ...except the results reported in Paper 1, which are released deliberately
 !paper1_pipeline/revision_analyses/results/
+# ...and the results of the Paper 2 revision (manifest, scoring outputs, coded warnings)
+!paper2_pipeline/revision/results/
 *.log
 
 # Python

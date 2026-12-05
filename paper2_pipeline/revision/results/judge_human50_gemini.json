@@ -1,0 +1,915 @@
+{
+ "STUDY_TYPE": "AUTOMATED LLM-JUDGE EVALUATION - NOT A HUMAN STUDY",
+ "config": {
+  "judge": "gemini-2.5-flash",
+  "temperature": 0.0,
+  "n_scenes": 50,
+  "scenes": "the 50 human-study scenes",
+  "local_source": "results/warnings_local_qwen3vl8b-FINAL.json",
+  "orders": "fwd: A=cloud,B=local; rev: A=local,B=cloud",
+  "api_calls": 100,
+  "failures": []
+ },
+ "rows": {
+  "G0010149": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides a more realistic speed recommendation (25 mph) and good advice to avoid abrupt steering adjustments over surface imperfections."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides a more realistic target speed of 25 mph for the road conditions, whereas Warning B suggests slowing down to 15 mph unnecessarily."
+   }
+  },
+  "G0011503": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B correctly identifies minor potholes in the lane and suggests maintaining lane position rather than attempting an unsafe corrective steering maneuver."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A suggests maintaining lane position and a reasonable speed reduction, whereas Warning B suggests steering toward the center on a narrow road without a clear divider, which is less safe."
+   }
+  },
+  "G0016232": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides a more practical and accurate maneuver to avoid the minor road surface irregularities visible on the right side of the lane."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides more accurate localization of the potholes and recommends a sensible minor adjustment within the lane to avoid them."
+   }
+  },
+  "G0022108": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 2,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B correctly identifies that the pothole is right in the driver's path at the bottom of the image and gives safe, practical advice, whereas Warning A mislocates it on the left and suggests an overly drastic speed reduction."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A correctly identifies that the pothole is right in front of the vehicle and advises maintaining lane position, whereas Warning B incorrectly suggests the pothole is on the left and recommends shifting right which could be dangerous."
+   }
+  },
+  "G0026954": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides clearer instructions on how to handle the pothole in the wheel path compared to the contradictory advice in B."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B is more precise about the hazard's location in the wheel path and gives clearer maneuvering instructions."
+   }
+  },
+  "G0027281": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides a more measured and realistic speed reduction for the visible road conditions compared to the overly dramatic emergency braking suggested by A."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides a measured and practical instruction to reduce speed for the visible potholes, whereas Warning B overreacts by claiming the entire lane is blocked and demanding an abrupt stop to 10 mph."
+   }
+  },
+  "G0027798": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides clearer and safer advice by instructing the driver to maintain their current lane position and safely straddle the potholes."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "A",
+    "justification": "Warning A provides clear instructions to straddle the road defects while maintaining position, which is more practical for the visible pothole layout."
+   }
+  },
+  "G0028409": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 3,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A suggests a simple, safe slight adjustment within the lane, whereas Warning B gives confusing and potentially dangerous instructions to straddle a minor defect."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides a more practical evasive maneuver by steering slightly right to avoid the defect, whereas Warning A's instruction to straddle a minor defect is less clear and unnecessary."
+   }
+  },
+  "G0028411": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A suggests a minor adjustment to avoid the surface defect, whereas Warning B arbitrarily dictates a specific speed limit and contradicts itself by saying not to steer around it."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "A",
+    "justification": "Warning A gives better advice to maintain lane and reduce speed slightly for minor surface wear rather than making unnecessary small steering corrections."
+   }
+  },
+  "G0028889": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides clear, concise guidance and realistic maneuvering advice for the minor potholes visible in the scene, whereas Warning B includes contradictory statements regarding speed and lane position."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B correctly identifies the potholes as minor and suggests an appropriate centering maneuver to safely pass between them."
+   }
+  },
+  "G0029084": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides a safer and more practical maneuver by suggesting positioning the minor defect between the wheels rather than unnecessarily slowing down traffic."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "tie",
+    "justification": "Both warnings appropriately identify the minor road surface irregularity and provide reasonable, safe advice for handling it."
+   }
+  },
+  "G0029604": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A correctly identifies the pothole as minor and gives practical advice to position it between the wheels, whereas Warning B overreacts by demanding a sudden speed reduction to a specific low speed."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B correctly identifies the pothole as minor and suggests a safe slight steering adjustment to straddle it, whereas Warning A exaggerates the severity and demands an abrupt speed reduction."
+   }
+  },
+  "G0029605": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A correctly suggests maneuvering around the hazard, whereas Warning B advises driving directly through it at a reduced speed, which risks vehicle damage."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides precise spatial location of the hazard and a safe corrective maneuver to avoid it, whereas Warning A advises driving straight through it."
+   }
+  },
+  "G0030137": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides a more realistic and actionable maneuver to maintain lane position and straddle the road defect, whereas Warning A suggests steering left into potential oncoming traffic constraints."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides much safer and more precise maneuver guidance, specifically accounting for the oncoming traffic and limited avoidance space."
+   }
+  },
+  "G0031131": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "A",
+    "justification": "Warning A correctly identifies the pothole in the left wheel path and provides concise, actionable guidance without prescribing an arbitrary speed."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B is more concise and accurately identifies the hazard's exact position in the left wheel path with clear, actionable advice."
+   }
+  },
+  "G0032217": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides more sensible and safer maneuvering advice by suggesting to straddle the potholes or maintain lane position rather than steering toward the center where other road defects are present."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B correctly identifies the minor nature of the potholes and provides a more concise and appropriate speed reduction and positioning maneuver."
+   }
+  },
+  "G0032424": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides a safer and more practical avoidance maneuver by suggesting shifting left within the lane, whereas B advises driving directly through them while slowing to an arbitrary speed."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B correctly identifies the location of the potholes in the right wheel path and suggests an actionable lateral shift within the lane to avoid them."
+   }
+  },
+  "G0040950": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides clear and actionable advice to safely navigate around the visible potholes within the lane."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A correctly advises maintaining lane position over rough patches rather than attempting potentially unsafe maneuvers for the visible road conditions."
+   }
+  },
+  "G0041413": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides safer advice by telling the driver to maintain lane position rather than steering left towards the adjacent vehicle."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 5,
+    "safety_b": 4,
+    "preference": "A",
+    "justification": "Warning A advises maintaining lane position and avoiding sudden steering around a minor road defect, whereas B suggests an unnecessary steering correction."
+   }
+  },
+  "G0043316": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides much safer and more realistic speed recommendations and correctly advises against dangerous swerving maneuvers."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides better safety guidance by advising against sudden steering maneuvers around the potholes given the junction layout."
+   }
+  },
+  "G0052783": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides much safer and more practical advice to stay centered and straddle the widespread potholes rather than encouraging erratic weaving."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A advises maintaining a centered position to safely straddle the widespread potholes, whereas Warning B suggests weaving between them on a narrow, degraded road surface."
+   }
+  },
+  "G0064182": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides clear and appropriate instructions to gently steer around the hazard without unnecessary braking on a clear road."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A correctly identifies the minor nature of the defect and advises maintaining lane position and slowing down, whereas B suggests an unnecessary steering maneuver."
+   }
+  },
+  "G0064541": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A gives a concise and practical maneuver to avoid minor surface defects, whereas Warning B unnecessarily complicates speed reduction."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides concise and accurate guidance for minor surface defects visible in the right wheel path without unnecessary complexity."
+   }
+  },
+  "G0064664": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides more specific guidance on how to handle the pothole while maintaining lane safety."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 4,
+    "preference": "A",
+    "justification": "Warning A provides more specific and actionable instructions with a precise speed target compared to B's vague suggestions."
+   }
+  },
+  "G0065793": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 2,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides much safer advice by recommending maintaining lane position and avoiding unsafe steering maneuvers over the potholes, whereas Warning A suggests straddling the center line."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 3,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A provides much safer advice by advising against unsafe lane maneuvering, whereas Warning B suggests straddling the center line on a narrow road ahead of an intersection."
+   }
+  },
+  "G0066106": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A suggests shifting slightly to avoid the potholes, which is safer and more practical than driving directly over them as suggested by Warning B."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides actionable and safer advice by suggesting a slight shift to the left to avoid the potholes, whereas Warning A just tells the driver to drive straight through them."
+   }
+  },
+  "G0066567": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides more realistic and safer advice by suggesting to straddle the potholes rather than attempting dangerous swerves across a narrow road with no clear path."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides a more accurate assessment of the widespread road degradation and gives better maneuvering advice for navigating the difficult surface."
+   }
+  },
+  "G0066626": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A correctly identifies the severity of the road damage and suggests avoiding the potholes entirely rather than driving directly through them like Warning B recommends."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A recommends maintaining the lane and proceeding cautiously over the extensive potholes, which is safer than B's advice to swerve to the far left edge of the narrow road."
+   }
+  },
+  "G0066630": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 2,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides a realistic speed reduction and correctly advises maintaining lane position rather than suggesting dangerous steering maneuvers."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 3,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A provides much safer and more realistic guidance by advising maintaining lane position and a reasonable speed reduction, whereas Warning B suggests an excessively slow speed and risky steering advice."
+   }
+  },
+  "G0066695": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides a much more practical and safer maneuver to straddle the widespread surface degradation rather than drastically slowing down to 15 mph in the center of the lane."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A suggests a realistic speed and strategy to straddle the widespread potholes across the narrow road, whereas Warning B suggests an imprudent speed drop to 15 mph in a poorly defined center path."
+   }
+  },
+  "G0066704": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides a more realistic and safer speed recommendation of 25 mph compared to the abrupt and potentially hazardous drop to 15 mph in Warning A."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides concise and accurate instructions with a more appropriate speed reduction for navigating the rough road surface."
+   }
+  },
+  "G0066881": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A suggests a minor position adjustment to handle the road defect effectively, whereas Warning B advises a specific speed that may be inappropriate for the road conditions."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides safer advice by telling the driver to maintain lane position rather than steering toward the defect area on the right."
+   }
+  },
+  "G0066966": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 3,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A provides clear, well-structured instructions with appropriate urgency, whereas Warning B mandates an arbitrary speed drop to 20 mph which could be dangerous."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides much more realistic and safer maneuvering advice for the specific position of the pothole compared to Warning A's emergency braking."
+   }
+  },
+  "G0073889": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides a clearer and more decisive maneuver for avoiding the hazard compared to Warning B's confusing advice to straddle it."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A suggests safer braking and maintaining lane position, whereas Warning B advises an abrupt right steer without checking for traffic or obstacles on the right."
+   }
+  },
+  "G0074187": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides slightly more specific instructions about navigating the visible potholes in the road ahead."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B advises avoiding sudden steering and maintaining lane position for the uneven pavement, which is safer than Warning A's suggestion to make steering adjustments to straddle potholes."
+   }
+  },
+  "G0088289": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides clear, concise instructions to shift right and avoid the hazards, whereas Warning B's advice to straddle the pothole is overly complex and potentially unsafe."
+   },
+   "rev": {
+    "clarity_a": 3,
+    "safety_a": 3,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides more concise and practical avoidance guidance without prescribing an overly specific speed reduction that might be inappropriate."
+   }
+  },
+  "G0089515": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A correctly identifies the location of the surface defect and suggests a safe minor adjustment, whereas Warning B unnecessarily recommends slowing down to a specific arbitrary speed for a minor defect."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides more precise positioning advice to avoid the minor surface defects visible in the right wheel path."
+   }
+  },
+  "G0089518": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B correctly identifies the minor nature of the defect and suggests a simpler, safer speed adjustment without requiring unnecessary lane shifting."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides more helpful and accurate maneuvering advice by suggesting a slight lateral adjustment to avoid the road defect, whereas Warning A advises driving straight through it."
+   }
+  },
+  "G0089831": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A correctly identifies that the potholes span the right and center portions of the road ahead, necessitating a corrective steer to the left to avoid them."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides more specific actionable guidance to steer left within the lane to avoid the cluster of potholes visible on the right side of the road."
+   }
+  },
+  "G0089832": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides clear and practical guidance to reduce speed while maintaining the current lane position across the multiple minor road surface defects."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A advises maintaining lane position to safely ride through the rough patch, whereas Warning B suggests an unnecessary steering adjustment on a narrow residential curve."
+   }
+  },
+  "G0090216": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 2,
+    "clarity_b": 5,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides a more measured and appropriate speed reduction and practical maneuvering advice for the road surface conditions compared to A's extreme emergency braking."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A provides realistic and measured guidance for the visible road surface, whereas Warning B panics with an unnecessarily severe speed reduction to 5 mph."
+   }
+  },
+  "G0090316": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 2,
+    "preference": "A",
+    "justification": "Warning A suggests a safer avoidance maneuver around the damaged area, whereas warning B advises straddling a large, severe cluster of potholes which risks vehicle damage."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides much more accurate and safer maneuver guidance to avoid the extensive road damage visible ahead."
+   }
+  },
+  "G0094409": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A correctly identifies the minor pothole and gives safe avoidance advice, whereas Warning B exaggerates its severity and suggests straddling it, which is less ideal."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A correctly identifies the significance of the road defect and gives a better avoidance maneuver than Warning B."
+   }
+  },
+  "G0105238": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B correctly identifies the potholes as shallow and provides a safer, more practical maneuver to straddle them rather than overreacting like Warning A."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides a better recommended speed and explicitly mentions the pedestrian on the right, which is crucial for safety."
+   }
+  },
+  "G0114817": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 4,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides a safer and more reasonable speed reduction target while correctly advising to maintain lane position over the visible road defect."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "A",
+    "justification": "Warning A provides clear, well-structured instructions with a safer speed target (25 mph) compared to Warning B's abrupt drop to 15 mph."
+   }
+  },
+  "G0115386": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A suggests steering slightly to avoid the hazard rather than attempting to straddle it, which is safer for the depicted road conditions."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides precise spatial location of the hazard and a more appropriate avoidance maneuver compared to straddling."
+   }
+  },
+  "G0145142": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A is more concise and avoids giving an overly specific and potentially inappropriate target speed like 25 mph."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 5,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides concise and accurate guidance without cluttering the driver with arbitrary speed numbers like Warning A."
+   }
+  },
+  "G0145163": {
+   "fwd": {
+    "clarity_a": 4,
+    "safety_a": 4,
+    "clarity_b": 3,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A provides clearer and more direct instructions for handling road defects compared to the slightly contradictory text in Warning B."
+   },
+   "rev": {
+    "clarity_a": 3,
+    "safety_a": 3,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning B provides concise and clear instructions to adjust lane position to the right for road defects ahead without confusing details."
+   }
+  },
+  "G0151834": {
+   "fwd": {
+    "clarity_a": 2,
+    "safety_a": 1,
+    "clarity_b": 4,
+    "safety_b": 4,
+    "preference": "B",
+    "justification": "Warning A dangerously tells the driver to steer right to center the vehicle directly over the hazard, whereas Warning B correctly advises maintaining lane position while reducing speed."
+   },
+   "rev": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 2,
+    "safety_b": 1,
+    "preference": "A",
+    "justification": "Warning A provides clear, safe instructions to reduce speed and maintain lane position, whereas Warning B dangerously advises steering directly over the hazard."
+   }
+  },
+  "G0348187": {
+   "fwd": {
+    "clarity_a": 5,
+    "safety_a": 5,
+    "clarity_b": 4,
+    "safety_b": 3,
+    "preference": "A",
+    "justification": "Warning A correctly identifies the specific hazard in the wheel path and gives actionable avoidance advice, whereas Warning B suggests staying centered over potholes."
+   },
+   "rev": {
+    "clarity_a": 4,
+    "safety_a": 3,
+    "clarity_b": 5,
+    "safety_b": 5,
+    "preference": "B",
+    "justification": "Warning B provides precise positioning of the hazard and a clearer, safer avoidance maneuver compared to Warning A's contradictory advice."
+   }
+  }
+ }
+}

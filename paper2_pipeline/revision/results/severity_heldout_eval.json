@@ -1,0 +1,1614 @@
+{
+ "A_v1_deployed": {
+  "split_rule": "per seed: 12 human-panel scenes excluded; 15% of the remaining scenes (random.shuffle with the model seed) form the validation set, which selects the best of 12 epochs; image and two-tower students of a seed share the split",
+  "deployed_students": {
+   "image_s42": {
+    "training": {
+     "scenes": 941,
+     "n": 2574,
+     "raw_agreement": 0.718726,
+     "kappa": 0.3574,
+     "weighted_kappa_quadratic": 0.495
+    },
+    "validation_used_for_epoch_selection": {
+     "scenes": 166,
+     "n": 476,
+     "raw_agreement": 0.722689,
+     "kappa": 0.3489,
+     "weighted_kappa_quadratic": 0.4994
+    },
+    "excluded_12_panel_scenes": {
+     "scenes": 12,
+     "n": 42,
+     "raw_agreement": 0.619048,
+     "kappa": 0.3835,
+     "weighted_kappa_quadratic": 0.58
+    }
+   },
+   "image_s43": {
+    "training": {
+     "scenes": 941,
+     "n": 2612,
+     "raw_agreement": 0.688744,
+     "kappa": 0.3275,
+     "weighted_kappa_quadratic": 0.462
+    },
+    "validation_used_for_epoch_selection": {
+     "scenes": 166,
+     "n": 438,
+     "raw_agreement": 0.687215,
+     "kappa": 0.3322,
+     "weighted_kappa_quadratic": 0.5193
+    },
+    "excluded_12_panel_scenes": {
+     "scenes": 12,
+     "n": 42,
+     "raw_agreement": 0.619048,
+     "kappa": 0.3835,
+     "weighted_kappa_quadratic": 0.58
+    }
+   },
+   "image_s44": {
+    "training": {
+     "scenes": 941,
+     "n": 2563,
+     "raw_agreement": 0.763558,
+     "kappa": 0.3821,
+     "weighted_kappa_quadratic": 0.5017
+    },
+    "validation_used_for_epoch_selection": {
+     "scenes": 166,
+     "n": 487,
+     "raw_agreement": 0.731006,
+     "kappa": 0.3666,
+     "weighted_kappa_quadratic": 0.4632
+    },
+    "excluded_12_panel_scenes": {
+     "scenes": 12,
+     "n": 42,
+     "raw_agreement": 0.619048,
+     "kappa": 0.3313,
+     "weighted_kappa_quadratic": 0.5581
+    }
+   },
+   "twotower_s42": {
+    "training": {
+     "scenes": 941,
+     "n": 2574,
+     "raw_agreement": 0.701243,
+     "kappa": 0.336,
+     "weighted_kappa_quadratic": 0.4475
+    },
+    "validation_used_for_epoch_selection": {
+     "scenes": 166,
+     "n": 476,
+     "raw_agreement": 0.716387,
+     "kappa": 0.3314,
+     "weighted_kappa_quadratic": 0.4831
+    },
+    "excluded_12_panel_scenes": {
+     "scenes": 12,
+     "n": 42,
+     "raw_agreement": 0.547619,
+     "kappa": 0.2611,
+     "weighted_kappa_quadratic": 0.4269
+    }
+   },
+   "twotower_s43": {
+    "training": {
+     "scenes": 941,
+     "n": 2612,
+     "raw_agreement": 0.711332,
+     "kappa": 0.3598,
+     "weighted_kappa_quadratic": 0.4767
+    },
+    "validation_used_for_epoch_selection": {
+     "scenes": 166,
+     "n": 438,
+     "raw_agreement": 0.728311,
+     "kappa": 0.3916,
+     "weighted_kappa_quadratic": 0.5437
+    },
+    "excluded_12_panel_scenes": {
+     "scenes": 12,
+     "n": 42,
+     "raw_agreement": 0.642857,
+     "kappa": 0.4112,
+     "weighted_kappa_quadratic": 0.6029
+    }
+   },
+   "twotower_s44": {
+    "training": {
+     "scenes": 941,
+     "n": 2563,
+     "raw_agreement": 0.708545,
+     "kappa": 0.3466,
+     "weighted_kappa_quadratic": 0.4679
+    },
+    "validation_used_for_epoch_selection": {
+     "scenes": 166,
+     "n": 487,
+     "raw_agreement": 0.685832,
+     "kappa": 0.3531,
+     "weighted_kappa_quadratic": 0.4772
+    },
+    "excluded_12_panel_scenes": {
+     "scenes": 12,
+     "n": 42,
+     "raw_agreement": 0.642857,
+     "kappa": 0.4225,
+     "weighted_kappa_quadratic": 0.5681
+    }
+   }
+  },
+  "ensemble_recomputed_matches_released_labels": 0.9977,
+  "deployed_ensemble_teacher_agreement": {
+   "all_3092_potholes (as reported in the submitted manuscript)": {
+    "n": 3092,
+    "raw_agreement": 0.72251,
+    "kappa": 0.369,
+    "weighted_kappa_quadratic": 0.4966
+   },
+   "by_number_of_students_that_trained_on_the_pothole": {
+    "0": {
+     "n": 56,
+     "raw_agreement": 0.678571,
+     "kappa": 0.4153,
+     "weighted_kappa_quadratic": 0.5736
+    },
+    "2": {
+     "n": 166,
+     "raw_agreement": 0.722892,
+     "kappa": 0.4259,
+     "weighted_kappa_quadratic": 0.5819
+    },
+    "4": {
+     "n": 1027,
+     "raw_agreement": 0.723466,
+     "kappa": 0.363,
+     "weighted_kappa_quadratic": 0.4947
+    },
+    "6": {
+     "n": 1843,
+     "raw_agreement": 0.723277,
+     "kappa": 0.3639,
+     "weighted_kappa_quadratic": 0.4831
+    }
+   },
+   "class_counts_student": {
+    "low": 2098,
+    "medium": 756,
+    "high": 238
+   },
+   "class_counts_teacher": {
+    "low": 2316,
+    "high": 173,
+    "medium": 603
+   }
+  },
+  "scenes_unseen_in_training_by_all_six": {
+   "excluded_panel_scenes": 12,
+   "other_scenes": 4
+  }
+ },
+ "B_v2_crossfitted": {
+  "design": "grouped 5-fold cross-fitting by road segment (frame gap <= 5); epoch chosen on an inner validation set against teacher labels; every prediction below comes from a model that never saw the pothole's road segment",
+  "partition_counts_per_fold": {
+   "0": {
+    "test_scenes": 149,
+    "test_segments": 39,
+    "test_potholes": 618,
+    "inner_val_scenes": 186,
+    "train_scenes": 784,
+    "test_class_counts": {
+     "low": 463,
+     "medium": 121,
+     "high": 34
+    }
+   },
+   "1": {
+    "test_scenes": 225,
+    "test_segments": 72,
+    "test_potholes": 618,
+    "inner_val_scenes": 163,
+    "train_scenes": 731,
+    "test_class_counts": {
+     "low": 463,
+     "medium": 120,
+     "high": 35
+    }
+   },
+   "2": {
+    "test_scenes": 244,
+    "test_segments": 73,
+    "test_potholes": 618,
+    "inner_val_scenes": 195,
+    "train_scenes": 680,
+    "test_class_counts": {
+     "low": 463,
+     "medium": 120,
+     "high": 35
+    }
+   },
+   "3": {
+    "test_scenes": 267,
+    "test_segments": 81,
+    "test_potholes": 620,
+    "inner_val_scenes": 91,
+    "train_scenes": 761,
+    "test_class_counts": {
+     "low": 464,
+     "medium": 121,
+     "high": 35
+    }
+   },
+   "4": {
+    "test_scenes": 234,
+    "test_segments": 76,
+    "test_potholes": 618,
+    "inner_val_scenes": 139,
+    "train_scenes": 746,
+    "test_class_counts": {
+     "low": 463,
+     "high": 34,
+     "medium": 121
+    }
+   }
+  },
+  "n_segments": {
+   "1": 496,
+   "5": 341,
+   "20": 223
+  },
+  "students": {
+   "image_s42": {
+    "n": 3092,
+    "raw_agreement": 0.716365,
+    "kappa": 0.3289,
+    "weighted_kappa_quadratic": 0.4436,
+    "kappa_ci95_segment_bootstrap": [
+     0.288,
+     0.364
+    ],
+    "kappa_per_fold": [
+     0.3644,
+     0.384,
+     0.2873,
+     0.2704,
+     0.346
+    ],
+    "best_epoch_per_fold": [
+     8,
+     9,
+     4,
+     10,
+     11
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.712983,
+     "kappa": 0.3199,
+     "weighted_kappa_quadratic": 0.4339
+    }
+   },
+   "image_s43": {
+    "n": 3092,
+    "raw_agreement": 0.703428,
+    "kappa": 0.335,
+    "weighted_kappa_quadratic": 0.4676,
+    "kappa_ci95_segment_bootstrap": [
+     0.301,
+     0.368
+    ],
+    "kappa_per_fold": [
+     0.32,
+     0.3578,
+     0.2816,
+     0.3555,
+     0.3628
+    ],
+    "best_epoch_per_fold": [
+     8,
+     12,
+     12,
+     11,
+     11
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.704299,
+     "kappa": 0.3329,
+     "weighted_kappa_quadratic": 0.4627
+    }
+   },
+   "image_s44": {
+    "n": 3092,
+    "raw_agreement": 0.706016,
+    "kappa": 0.3361,
+    "weighted_kappa_quadratic": 0.4451,
+    "kappa_ci95_segment_bootstrap": [
+     0.307,
+     0.367
+    ],
+    "kappa_per_fold": [
+     0.3341,
+     0.3582,
+     0.3045,
+     0.3728,
+     0.3107
+    ],
+    "best_epoch_per_fold": [
+     10,
+     11,
+     4,
+     10,
+     6
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.702128,
+     "kappa": 0.3166,
+     "weighted_kappa_quadratic": 0.439
+    }
+   },
+   "image_s45": {
+    "n": 3092,
+    "raw_agreement": 0.72348,
+    "kappa": 0.3442,
+    "weighted_kappa_quadratic": 0.4826,
+    "kappa_ci95_segment_bootstrap": [
+     0.314,
+     0.381
+    ],
+    "kappa_per_fold": [
+     0.3471,
+     0.4363,
+     0.3436,
+     0.3173,
+     0.2906
+    ],
+    "best_epoch_per_fold": [
+     5,
+     9,
+     8,
+     11,
+     9
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.722536,
+     "kappa": 0.3388,
+     "weighted_kappa_quadratic": 0.4732
+    }
+   },
+   "image_s46": {
+    "n": 3092,
+    "raw_agreement": 0.741591,
+    "kappa": 0.3048,
+    "weighted_kappa_quadratic": 0.4151,
+    "kappa_ci95_segment_bootstrap": [
+     0.262,
+     0.343
+    ],
+    "kappa_per_fold": [
+     0.3586,
+     0.0,
+     0.3184,
+     0.3488,
+     0.3821
+    ],
+    "best_epoch_per_fold": [
+     8,
+     1,
+     7,
+     11,
+     9
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.743378,
+     "kappa": 0.3098,
+     "weighted_kappa_quadratic": 0.4146
+    }
+   },
+   "image_s47": {
+    "n": 3092,
+    "raw_agreement": 0.707309,
+    "kappa": 0.3501,
+    "weighted_kappa_quadratic": 0.4728,
+    "kappa_ci95_segment_bootstrap": [
+     0.318,
+     0.379
+    ],
+    "kappa_per_fold": [
+     0.36,
+     0.3539,
+     0.338,
+     0.42,
+     0.2869
+    ],
+    "best_epoch_per_fold": [
+     10,
+     12,
+     11,
+     10,
+     12
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.707772,
+     "kappa": 0.3489,
+     "weighted_kappa_quadratic": 0.4763
+    }
+   },
+   "image_s48": {
+    "n": 3092,
+    "raw_agreement": 0.674968,
+    "kappa": 0.2937,
+    "weighted_kappa_quadratic": 0.4137,
+    "kappa_ci95_segment_bootstrap": [
+     0.255,
+     0.331
+    ],
+    "kappa_per_fold": [
+     0.349,
+     0.3484,
+     0.3625,
+     0.2866,
+     0.1629
+    ],
+    "best_epoch_per_fold": [
+     10,
+     9,
+     11,
+     7,
+     4
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.668693,
+     "kappa": 0.2828,
+     "weighted_kappa_quadratic": 0.3995
+    }
+   },
+   "image_s49": {
+    "n": 3092,
+    "raw_agreement": 0.675614,
+    "kappa": 0.3147,
+    "weighted_kappa_quadratic": 0.4576,
+    "kappa_ci95_segment_bootstrap": [
+     0.286,
+     0.346
+    ],
+    "kappa_per_fold": [
+     0.317,
+     0.3131,
+     0.3305,
+     0.2966,
+     0.32
+    ],
+    "best_epoch_per_fold": [
+     10,
+     10,
+     7,
+     5,
+     10
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.683022,
+     "kappa": 0.3202,
+     "weighted_kappa_quadratic": 0.4566
+    }
+   },
+   "image_s50": {
+    "n": 3092,
+    "raw_agreement": 0.72251,
+    "kappa": 0.3334,
+    "weighted_kappa_quadratic": 0.4695,
+    "kappa_ci95_segment_bootstrap": [
+     0.304,
+     0.369
+    ],
+    "kappa_per_fold": [
+     0.3063,
+     0.3541,
+     0.3334,
+     0.3383,
+     0.3348
+    ],
+    "best_epoch_per_fold": [
+     7,
+     8,
+     10,
+     4,
+     10
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.725141,
+     "kappa": 0.3301,
+     "weighted_kappa_quadratic": 0.4633
+    }
+   },
+   "twotower_s42": {
+    "n": 3092,
+    "raw_agreement": 0.699547,
+    "kappa": 0.3042,
+    "weighted_kappa_quadratic": 0.4209,
+    "kappa_ci95_segment_bootstrap": [
+     0.271,
+     0.337
+    ],
+    "kappa_per_fold": [
+     0.3419,
+     0.2695,
+     0.2724,
+     0.3381,
+     0.3087
+    ],
+    "best_epoch_per_fold": [
+     7,
+     12,
+     12,
+     6,
+     10
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.708207,
+     "kappa": 0.3106,
+     "weighted_kappa_quadratic": 0.432
+    }
+   },
+   "twotower_s43": {
+    "n": 3092,
+    "raw_agreement": 0.71119,
+    "kappa": 0.3185,
+    "weighted_kappa_quadratic": 0.4466,
+    "kappa_ci95_segment_bootstrap": [
+     0.288,
+     0.355
+    ],
+    "kappa_per_fold": [
+     0.2924,
+     0.3541,
+     0.3578,
+     0.3029,
+     0.2843
+    ],
+    "best_epoch_per_fold": [
+     8,
+     12,
+     8,
+     7,
+     12
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.715588,
+     "kappa": 0.32,
+     "weighted_kappa_quadratic": 0.4437
+    }
+   },
+   "twotower_s44": {
+    "n": 3092,
+    "raw_agreement": 0.708926,
+    "kappa": 0.3294,
+    "weighted_kappa_quadratic": 0.4453,
+    "kappa_ci95_segment_bootstrap": [
+     0.295,
+     0.362
+    ],
+    "kappa_per_fold": [
+     0.3343,
+     0.2997,
+     0.3315,
+     0.3561,
+     0.3301
+    ],
+    "best_epoch_per_fold": [
+     5,
+     12,
+     4,
+     7,
+     11
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.715154,
+     "kappa": 0.3279,
+     "weighted_kappa_quadratic": 0.4464
+    }
+   },
+   "twotower_s45": {
+    "n": 3092,
+    "raw_agreement": 0.719599,
+    "kappa": 0.3472,
+    "weighted_kappa_quadratic": 0.4728,
+    "kappa_ci95_segment_bootstrap": [
+     0.314,
+     0.378
+    ],
+    "kappa_per_fold": [
+     0.3766,
+     0.3441,
+     0.3344,
+     0.3982,
+     0.295
+    ],
+    "best_epoch_per_fold": [
+     5,
+     9,
+     11,
+     9,
+     11
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.725575,
+     "kappa": 0.3488,
+     "weighted_kappa_quadratic": 0.4754
+    }
+   },
+   "twotower_s46": {
+    "n": 3092,
+    "raw_agreement": 0.695019,
+    "kappa": 0.3293,
+    "weighted_kappa_quadratic": 0.4559,
+    "kappa_ci95_segment_bootstrap": [
+     0.296,
+     0.358
+    ],
+    "kappa_per_fold": [
+     0.3317,
+     0.3457,
+     0.3351,
+     0.3289,
+     0.3053
+    ],
+    "best_epoch_per_fold": [
+     11,
+     11,
+     12,
+     11,
+     5
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.692575,
+     "kappa": 0.3213,
+     "weighted_kappa_quadratic": 0.441
+    }
+   },
+   "twotower_s47": {
+    "n": 3092,
+    "raw_agreement": 0.67141,
+    "kappa": 0.2987,
+    "weighted_kappa_quadratic": 0.4366,
+    "kappa_ci95_segment_bootstrap": [
+     0.264,
+     0.329
+    ],
+    "kappa_per_fold": [
+     0.354,
+     0.2912,
+     0.3288,
+     0.3204,
+     0.2136
+    ],
+    "best_epoch_per_fold": [
+     2,
+     10,
+     11,
+     7,
+     11
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.670864,
+     "kappa": 0.2953,
+     "weighted_kappa_quadratic": 0.4304
+    }
+   },
+   "twotower_s48": {
+    "n": 3092,
+    "raw_agreement": 0.721216,
+    "kappa": 0.3294,
+    "weighted_kappa_quadratic": 0.4109,
+    "kappa_ci95_segment_bootstrap": [
+     0.297,
+     0.376
+    ],
+    "kappa_per_fold": [
+     0.2803,
+     0.3093,
+     0.3289,
+     0.3754,
+     0.3548
+    ],
+    "best_epoch_per_fold": [
+     10,
+     1,
+     8,
+     7,
+     5
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.720799,
+     "kappa": 0.3255,
+     "weighted_kappa_quadratic": 0.397
+    }
+   },
+   "twotower_s49": {
+    "n": 3092,
+    "raw_agreement": 0.715718,
+    "kappa": 0.326,
+    "weighted_kappa_quadratic": 0.4496,
+    "kappa_ci95_segment_bootstrap": [
+     0.291,
+     0.356
+    ],
+    "kappa_per_fold": [
+     0.3324,
+     0.2859,
+     0.3432,
+     0.3218,
+     0.3596
+    ],
+    "best_epoch_per_fold": [
+     10,
+     12,
+     5,
+     8,
+     6
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.720799,
+     "kappa": 0.3319,
+     "weighted_kappa_quadratic": 0.4478
+    }
+   },
+   "twotower_s50": {
+    "n": 3092,
+    "raw_agreement": 0.692755,
+    "kappa": 0.3153,
+    "weighted_kappa_quadratic": 0.4475,
+    "kappa_ci95_segment_bootstrap": [
+     0.288,
+     0.347
+    ],
+    "kappa_per_fold": [
+     0.3003,
+     0.2767,
+     0.3328,
+     0.3449,
+     0.3167
+    ],
+    "best_epoch_per_fold": [
+     10,
+     8,
+     9,
+     10,
+     10
+    ],
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.696049,
+     "kappa": 0.312,
+     "weighted_kappa_quadratic": 0.4464
+    }
+   }
+  },
+  "ensembles": {
+   "E1_seeds_42_44": {
+    "n": 3092,
+    "raw_agreement": 0.729301,
+    "kappa": 0.348,
+    "weighted_kappa_quadratic": 0.4694,
+    "kappa_ci95_segment_bootstrap": [
+     0.317,
+     0.385
+    ],
+    "raw_agreement_ci95_segment_bootstrap": [
+     0.698,
+     0.756
+    ],
+    "class_counts": {
+     "low": 2234,
+     "high": 233,
+     "medium": 625
+    },
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.730786,
+     "kappa": 0.3427,
+     "weighted_kappa_quadratic": 0.466
+    },
+    "confusion_rows_teacher_cols_student": [
+     [
+      1947,
+      305,
+      64
+     ],
+     [
+      244,
+      249,
+      110
+     ],
+     [
+      43,
+      71,
+      59
+     ]
+    ]
+   },
+   "E2_seeds_45_47": {
+    "n": 3092,
+    "raw_agreement": 0.724774,
+    "kappa": 0.3567,
+    "weighted_kappa_quadratic": 0.485,
+    "kappa_ci95_segment_bootstrap": [
+     0.326,
+     0.386
+    ],
+    "raw_agreement_ci95_segment_bootstrap": [
+     0.694,
+     0.75
+    ],
+    "class_counts": {
+     "low": 2166,
+     "high": 244,
+     "medium": 682
+    },
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.724273,
+     "kappa": 0.3518,
+     "weighted_kappa_quadratic": 0.4782
+    },
+    "confusion_rows_teacher_cols_student": [
+     [
+      1898,
+      360,
+      58
+     ],
+     [
+      226,
+      267,
+      110
+     ],
+     [
+      42,
+      55,
+      76
+     ]
+    ]
+   },
+   "E3_seeds_48_50": {
+    "n": 3092,
+    "raw_agreement": 0.719276,
+    "kappa": 0.3422,
+    "weighted_kappa_quadratic": 0.4659,
+    "kappa_ci95_segment_bootstrap": [
+     0.316,
+     0.373
+    ],
+    "raw_agreement_ci95_segment_bootstrap": [
+     0.694,
+     0.742
+    ],
+    "class_counts": {
+     "low": 2167,
+     "high": 224,
+     "medium": 701
+    },
+    "k20_clean_subset": {
+     "n": 2303,
+     "raw_agreement": 0.723404,
+     "kappa": 0.346,
+     "weighted_kappa_quadratic": 0.4612
+    },
+    "confusion_rows_teacher_cols_student": [
+     [
+      1895,
+      363,
+      58
+     ],
+     [
+      230,
+      268,
+      105
+     ],
+     [
+      42,
+      70,
+      61
+     ]
+    ]
+   }
+  },
+  "ensemble_mean_sd_over_independent_ensembles": {
+   "raw_agreement": [
+    0.7245,
+    0.005
+   ],
+   "kappa": [
+    0.349,
+    0.0073
+   ],
+   "weighted_kappa_quadratic": [
+    0.4734,
+    0.0102
+   ]
+  },
+  "single_student_kappa_mean_sd": [
+   0.3244,
+   0.0165,
+   18
+  ],
+  "single_student_raw_agreement_mean_sd": [
+   0.7059,
+   0.0187,
+   18
+  ]
+ },
+ "C_human_panels": {
+  "panel_1_38_items": {
+   "n_items": 38,
+   "n_scenes": 11,
+   "n_segments": 11,
+   "human_class_counts": {
+    "low": 13,
+    "medium": 15,
+    "high": 10
+   },
+   "cloud_released_labels": {
+    "n": 38,
+    "raw_agreement": 0.552632,
+    "kappa": 0.3207,
+    "weighted_kappa_quadratic": 0.4056,
+    "kappa_ci95_segment_bootstrap": [
+     0.066,
+     0.475
+    ],
+    "kappa_ci95_scene_bootstrap": [
+     0.061,
+     0.48
+    ],
+    "confusion_rows_human_cols_grader": [
+     [
+      12,
+      1,
+      0
+     ],
+     [
+      5,
+      6,
+      4
+     ],
+     [
+      4,
+      3,
+      3
+     ]
+    ],
+    "recall_per_class": {
+     "low": [
+      12,
+      13
+     ],
+     "medium": [
+      6,
+      15
+     ],
+     "high": [
+      3,
+      10
+     ]
+    },
+    "predicted_class_counts": {
+     "low": 21,
+     "medium": 10,
+     "high": 7
+    }
+   },
+   "v1_deployed_ensemble (panel-1 scenes excluded from training; other items in-sample)": {
+    "n": 38,
+    "raw_agreement": 0.5,
+    "kappa": 0.2319,
+    "weighted_kappa_quadratic": 0.3127,
+    "kappa_ci95_segment_bootstrap": [
+     -0.111,
+     0.54
+    ],
+    "kappa_ci95_scene_bootstrap": [
+     -0.125,
+     0.557
+    ],
+    "confusion_rows_human_cols_grader": [
+     [
+      10,
+      2,
+      1
+     ],
+     [
+      5,
+      7,
+      3
+     ],
+     [
+      3,
+      5,
+      2
+     ]
+    ],
+    "recall_per_class": {
+     "low": [
+      10,
+      13
+     ],
+     "medium": [
+      7,
+      15
+     ],
+     "high": [
+      2,
+      10
+     ]
+    },
+    "predicted_class_counts": {
+     "low": 18,
+     "medium": 14,
+     "high": 6
+    }
+   },
+   "v2_crossfitted": {
+    "E1_seeds_42_44": {
+     "n": 38,
+     "raw_agreement": 0.473684,
+     "kappa": 0.1932,
+     "weighted_kappa_quadratic": 0.3036,
+     "kappa_ci95_segment_bootstrap": [
+      -0.094,
+      0.463
+     ],
+     "kappa_ci95_scene_bootstrap": [
+      -0.105,
+      0.457
+     ],
+     "confusion_rows_human_cols_grader": [
+      [
+       11,
+       1,
+       1
+      ],
+      [
+       5,
+       6,
+       4
+      ],
+      [
+       3,
+       6,
+       1
+      ]
+     ],
+     "recall_per_class": {
+      "low": [
+       11,
+       13
+      ],
+      "medium": [
+       6,
+       15
+      ],
+      "high": [
+       1,
+       10
+      ]
+     },
+     "predicted_class_counts": {
+      "low": 19,
+      "medium": 13,
+      "high": 6
+     }
+    },
+    "E2_seeds_45_47": {
+     "n": 38,
+     "raw_agreement": 0.552632,
+     "kappa": 0.3178,
+     "weighted_kappa_quadratic": 0.3844,
+     "kappa_ci95_segment_bootstrap": [
+      -0.075,
+      0.67
+     ],
+     "kappa_ci95_scene_bootstrap": [
+      -0.064,
+      0.68
+     ],
+     "confusion_rows_human_cols_grader": [
+      [
+       11,
+       1,
+       1
+      ],
+      [
+       5,
+       7,
+       3
+      ],
+      [
+       3,
+       4,
+       3
+      ]
+     ],
+     "recall_per_class": {
+      "low": [
+       11,
+       13
+      ],
+      "medium": [
+       7,
+       15
+      ],
+      "high": [
+       3,
+       10
+      ]
+     },
+     "predicted_class_counts": {
+      "low": 19,
+      "medium": 12,
+      "high": 7
+     }
+    },
+    "E3_seeds_48_50": {
+     "n": 38,
+     "raw_agreement": 0.421053,
+     "kappa": 0.1001,
+     "weighted_kappa_quadratic": 0.2151,
+     "kappa_ci95_segment_bootstrap": [
+      -0.162,
+      0.331
+     ],
+     "kappa_ci95_scene_bootstrap": [
+      -0.167,
+      0.345
+     ],
+     "confusion_rows_human_cols_grader": [
+      [
+       10,
+       2,
+       1
+      ],
+      [
+       7,
+       6,
+       2
+      ],
+      [
+       3,
+       7,
+       0
+      ]
+     ],
+     "recall_per_class": {
+      "low": [
+       10,
+       13
+      ],
+      "medium": [
+       6,
+       15
+      ],
+      "high": [
+       0,
+       10
+      ]
+     },
+     "predicted_class_counts": {
+      "low": 20,
+      "medium": 15,
+      "high": 3
+     }
+    }
+   },
+   "v2_single_student_kappa_mean_sd_n": [
+    0.2431,
+    0.1158,
+    18
+   ],
+   "v2_kappa_mean_sd_over_ensembles": [
+    0.2037,
+    0.1092
+   ],
+   "v2_agreement_mean_over_ensembles": 0.4825,
+   "v2_kappa_ci95_test_and_training_segment_bootstrap": [
+    -0.126,
+    0.578
+   ],
+   "paired_delta_kappa_student_minus_cloud_segment_bootstrap": {
+    "point_mean_over_ensembles": -0.117,
+    "ci95_test_and_training_uncertainty": [
+     -0.37,
+     0.239
+    ],
+    "ci95_test_uncertainty_only_(mean of ensembles)": [
+     -0.306,
+     0.16
+    ]
+   },
+   "v2_kappa_ci95_test_and_training_scene_bootstrap": [
+    -0.121,
+    0.586
+   ],
+   "paired_delta_kappa_student_minus_cloud_scene_bootstrap": {
+    "point_mean_over_ensembles": -0.117,
+    "ci95_test_and_training_uncertainty": [
+     -0.367,
+     0.243
+    ],
+    "ci95_test_uncertainty_only_(mean of ensembles)": [
+     -0.309,
+     0.156
+    ]
+   }
+  },
+  "panel_2_101_items": {
+   "n_items": 101,
+   "n_scenes": 69,
+   "n_segments": 52,
+   "human_class_counts": {
+    "low": 23,
+    "medium": 47,
+    "high": 31
+   },
+   "cloud_released_labels": {
+    "n": 101,
+    "raw_agreement": 0.415842,
+    "kappa": 0.1386,
+    "weighted_kappa_quadratic": 0.3203,
+    "kappa_ci95_segment_bootstrap": [
+     -0.034,
+     0.306
+    ],
+    "kappa_ci95_scene_bootstrap": [
+     -0.032,
+     0.294
+    ],
+    "confusion_rows_human_cols_grader": [
+     [
+      16,
+      6,
+      1
+     ],
+     [
+      19,
+      14,
+      14
+     ],
+     [
+      8,
+      11,
+      12
+     ]
+    ],
+    "recall_per_class": {
+     "low": [
+      16,
+      23
+     ],
+     "medium": [
+      14,
+      47
+     ],
+     "high": [
+      12,
+      31
+     ]
+    },
+    "predicted_class_counts": {
+     "low": 43,
+     "medium": 31,
+     "high": 27
+    }
+   },
+   "v1_deployed_ensemble (panel-1 scenes excluded from training; other items in-sample)": {
+    "n": 101,
+    "raw_agreement": 0.475248,
+    "kappa": 0.228,
+    "weighted_kappa_quadratic": 0.3688,
+    "kappa_ci95_segment_bootstrap": [
+     0.064,
+     0.385
+    ],
+    "kappa_ci95_scene_bootstrap": [
+     0.066,
+     0.385
+    ],
+    "confusion_rows_human_cols_grader": [
+     [
+      19,
+      2,
+      2
+     ],
+     [
+      23,
+      18,
+      6
+     ],
+     [
+      7,
+      13,
+      11
+     ]
+    ],
+    "recall_per_class": {
+     "low": [
+      19,
+      23
+     ],
+     "medium": [
+      18,
+      47
+     ],
+     "high": [
+      11,
+      31
+     ]
+    },
+    "predicted_class_counts": {
+     "low": 49,
+     "medium": 33,
+     "high": 19
+    }
+   },
+   "v2_crossfitted": {
+    "E1_seeds_42_44": {
+     "n": 101,
+     "raw_agreement": 0.50495,
+     "kappa": 0.2658,
+     "weighted_kappa_quadratic": 0.3786,
+     "kappa_ci95_segment_bootstrap": [
+      0.134,
+      0.394
+     ],
+     "kappa_ci95_scene_bootstrap": [
+      0.135,
+      0.402
+     ],
+     "confusion_rows_human_cols_grader": [
+      [
+       20,
+       1,
+       2
+      ],
+      [
+       21,
+       21,
+       5
+      ],
+      [
+       7,
+       14,
+       10
+      ]
+     ],
+     "recall_per_class": {
+      "low": [
+       20,
+       23
+      ],
+      "medium": [
+       21,
+       47
+      ],
+      "high": [
+       10,
+       31
+      ]
+     },
+     "predicted_class_counts": {
+      "low": 48,
+      "medium": 36,
+      "high": 17
+     }
+    },
+    "E2_seeds_45_47": {
+     "n": 101,
+     "raw_agreement": 0.514851,
+     "kappa": 0.2846,
+     "weighted_kappa_quadratic": 0.4202,
+     "kappa_ci95_segment_bootstrap": [
+      0.131,
+      0.425
+     ],
+     "kappa_ci95_scene_bootstrap": [
+      0.13,
+      0.433
+     ],
+     "confusion_rows_human_cols_grader": [
+      [
+       20,
+       2,
+       1
+      ],
+      [
+       22,
+       20,
+       5
+      ],
+      [
+       7,
+       12,
+       12
+      ]
+     ],
+     "recall_per_class": {
+      "low": [
+       20,
+       23
+      ],
+      "medium": [
+       20,
+       47
+      ],
+      "high": [
+       12,
+       31
+      ]
+     },
+     "predicted_class_counts": {
+      "low": 49,
+      "medium": 34,
+      "high": 18
+     }
+    },
+    "E3_seeds_48_50": {
+     "n": 101,
+     "raw_agreement": 0.405941,
+     "kappa": 0.1189,
+     "weighted_kappa_quadratic": 0.2469,
+     "kappa_ci95_segment_bootstrap": [
+      -0.006,
+      0.259
+     ],
+     "kappa_ci95_scene_bootstrap": [
+      -0.013,
+      0.271
+     ],
+     "confusion_rows_human_cols_grader": [
+      [
+       19,
+       1,
+       3
+      ],
+      [
+       25,
+       18,
+       4
+      ],
+      [
+       8,
+       19,
+       4
+      ]
+     ],
+     "recall_per_class": {
+      "low": [
+       19,
+       23
+      ],
+      "medium": [
+       18,
+       47
+      ],
+      "high": [
+       4,
+       31
+      ]
+     },
+     "predicted_class_counts": {
+      "low": 52,
+      "medium": 38,
+      "high": 11
+     }
+    }
+   },
+   "v2_single_student_kappa_mean_sd_n": [
+    0.2121,
+    0.0832,
+    18
+   ],
+   "v2_kappa_mean_sd_over_ensembles": [
+    0.2231,
+    0.0907
+   ],
+   "v2_agreement_mean_over_ensembles": 0.4752,
+   "v2_kappa_ci95_test_and_training_segment_bootstrap": [
+    0.025,
+    0.402
+   ],
+   "paired_delta_kappa_student_minus_cloud_segment_bootstrap": {
+    "point_mean_over_ensembles": 0.0845,
+    "ci95_test_and_training_uncertainty": [
+     -0.148,
+     0.285
+    ],
+    "ci95_test_uncertainty_only_(mean of ensembles)": [
+     -0.065,
+     0.245
+    ]
+   },
+   "v2_kappa_ci95_test_and_training_scene_bootstrap": [
+    0.022,
+    0.402
+   ],
+   "paired_delta_kappa_student_minus_cloud_scene_bootstrap": {
+    "point_mean_over_ensembles": 0.0845,
+    "ci95_test_and_training_uncertainty": [
+     -0.135,
+     0.287
+    ],
+    "ci95_test_uncertainty_only_(mean of ensembles)": [
+     -0.053,
+     0.239
+    ]
+   }
+  },
+  "human_pairwise_kappa": {
+   "panel_1": 0.453,
+   "panel_2": 0.605
+  }
+ },
+ "D_sensitivity": {
+  "analytic": "R = 0.5 S_d + 0.3 S_a + 0.2 S_p with S_d in {20, 60, 100}: a one-class severity error changes R by exactly 20 points, the width of one risk category, so the pothole's own category always moves by one level",
+  "corpus_single_one_class_shift": {
+   "n_shifts": 3854,
+   "scene_urgency_raised": 1503,
+   "scene_urgency_lowered": 397,
+   "scene_urgency_changed_share": 0.493
+  },
+  "pothole_risk_category_vs_human_severity_panel_1_38_items": {
+   "student": {
+    "n": 38,
+    "same_risk_category": 19,
+    "under_rated_vs_human": 14,
+    "over_rated_vs_human": 5,
+    "off_by_two_or_more": 4
+   },
+   "cloud": {
+    "n": 38,
+    "same_risk_category": 21,
+    "under_rated_vs_human": 12,
+    "over_rated_vs_human": 5,
+    "off_by_two_or_more": 4
+   }
+  },
+  "pothole_risk_category_vs_human_severity_panel_2_101_items": {
+   "student": {
+    "n": 101,
+    "same_risk_category": 51,
+    "under_rated_vs_human": 42,
+    "over_rated_vs_human": 8,
+    "off_by_two_or_more": 9
+   },
+   "cloud": {
+    "n": 101,
+    "same_risk_category": 43,
+    "under_rated_vs_human": 37,
+    "over_rated_vs_human": 21,
+    "off_by_two_or_more": 9
+   }
+  },
+  "note": "the panels are not random samples of the corpus, so panel error rates are reported for the panels only and are not extrapolated to corpus-level urgency error rates"
+ },
+ "_status": {
+  "v2_students_complete": 18,
+  "v2_ensembles_complete": 3
+ }
+}
