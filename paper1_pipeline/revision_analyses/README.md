@@ -9,7 +9,7 @@ output is in `results/`.
 These two scripts need only the files in `data/`:
 
 ```bash
-python paper1_pipeline/revision_analyses/panel_analysis.py     # Tables 6, 7, 8, 16
+python paper1_pipeline/revision_analyses/panel_analysis.py     # Tables 6, 7, 8, 18
 python paper1_pipeline/revision_analyses/warning_analysis.py   # Tables 9-13
 ```
 
@@ -37,3 +37,6 @@ The prompt ablation in the paper uses Gemini 2.5 Pro in all six arms, with one
 generation configuration. Arm 1 is the published image-only prompt and arm 6 the
 published hybrid prompt, both verbatim; arms 2–5 remove components from the hybrid
 prompt.
+
+The analyses added in the second revision (matched-configuration warning study, severity-error
+propagation, Figs. 5–8) are in [`round2/`](round2/README.md).
