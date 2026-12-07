@@ -1,0 +1,42 @@
+{
+ "scene": "G0052787",
+ "rule": "all three raters preferred hybrid; max mean clarity+safety margin; tie -> clarity margin",
+ "n_unanimous_hybrid_scenes": 11,
+ "ratings": {
+  "votes": 3.0,
+  "clarity": 2.0,
+  "safety": 1.0,
+  "margin": 3.0
+ },
+ "n_potholes": 1,
+ "governing": {
+  "severity": "low",
+  "zone": "in_path_left",
+  "distance": "Near",
+  "risk_index": 45.0,
+  "risk_category": "Medium"
+ },
+ "rubric_urgency": "medium",
+ "image_only": {
+  "warning_message": "Caution, extensive road surface damage detected ahead. The pavement is highly uneven across all lanes.",
+  "maneuver_suggestion": "Reduce speed significantly and proceed with caution. Do not swerve, as hazards are widespread.",
+  "urgency_level": "high",
+  "reasoning": "The road surface shows widespread pavement deterioration, including numerous uneven patches, depressions, and cracking across the entire width of the road. The defects are not isolated, making avoidance by changing lane position impractical and necessitating a significant speed reduction for safety.",
+  "affected_lanes": [
+   "center",
+   "left",
+   "right"
+  ],
+  "recommended_speed_reduction": "15 mph"
+ },
+ "hybrid": {
+  "warning_message": "Uneven road surface ahead in the left wheel path. Prepare to adjust position.",
+  "maneuver_suggestion": "Shift slightly to the right within the lane to avoid the hazard. Reduce speed to 20 mph.",
+  "urgency_level": "medium",
+  "reasoning": "A low-depth pothole is detected in the left wheel path at a near distance (0-10m), resulting in a medium risk score of 45/100. The visual context confirms a generally degraded road surface, but there is sufficient space to the right for a safe, minor avoidance maneuver.",
+  "affected_lanes": [
+   "left"
+  ],
+  "recommended_speed_reduction": "20 mph"
+ }
+}

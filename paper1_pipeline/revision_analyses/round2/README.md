@@ -25,6 +25,7 @@ python paper1_pipeline/revision_analyses/round2/figures_5_6.py                  
 | Script | Paper | Inputs |
 |---|---|---|
 | `generate_matched_warnings.py` | Sec. VI-C | Regenerates both warnings for the 50 study scenes in one run and one configuration. Needs the ENPAD scenes (`POTHOLE_ROOT`) and a Gemini API key. Output: `results/matched_warnings.json` (all 100 outputs, as rated). |
-| `example_figures.py` | Sec. V-D, Figs. 7–8 | Draws one scene at random from each urgency transition and prints both warnings verbatim. Needs the raw ENPAD frames (`POTHOLE_ROOT`). |
+| `example_figures.py` | Sec. V-D, Fig. 8 | Draws a scene at random from the high→medium transition and prints both warnings verbatim. Needs the raw ENPAD frames (`POTHOLE_ROOT`). |
+| `fig7_rated_example.py` | Sec. V-D, Fig. 7 | Selects the matched-study scene that all three raters preferred for the hybrid warning with the largest rating margin, and prints both rated warnings verbatim. Needs the raw ENPAD frames (`POTHOLE_ROOT`). |
 
 Ratings: `data/human_studies/warning_study_matched_ratings.csv` (see `data/human_studies/README.md`).
