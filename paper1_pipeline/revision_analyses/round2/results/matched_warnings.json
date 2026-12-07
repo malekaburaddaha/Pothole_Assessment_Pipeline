@@ -1,0 +1,1295 @@
+{
+ "config": {
+  "backend": "gemini",
+  "model": "gemini-2.5-pro",
+  "arms": [
+   "image_only",
+   "hybrid_full"
+  ],
+  "n_scenes": 50,
+  "scenes": [
+   "G0011503",
+   "G0011590",
+   "G0011873",
+   "G0027048",
+   "G0027799",
+   "G0028002",
+   "G0028271",
+   "G0028274",
+   "G0028417",
+   "G0029081",
+   "G0029320",
+   "G0029605",
+   "G0030285",
+   "G0030289",
+   "G0030687",
+   "G0030970",
+   "G0031367",
+   "G0031591",
+   "G0031652",
+   "G0040980",
+   "G0052190",
+   "G0052398",
+   "G0052464",
+   "G0052787",
+   "G0063629",
+   "G0064185",
+   "G0064482",
+   "G0064488",
+   "G0064499",
+   "G0064852",
+   "G0065300",
+   "G0066028",
+   "G0066421",
+   "G0066561",
+   "G0066579",
+   "G0066612",
+   "G0066619",
+   "G0066629",
+   "G0066641",
+   "G0066651",
+   "G0066887",
+   "G0067037",
+   "G0077960",
+   "G0089433",
+   "G0089830",
+   "G0090163",
+   "G0090220",
+   "G0090391",
+   "G0114967",
+   "G0134508"
+  ],
+  "source_of_scenes": "data/human_studies/warning_study_ratings.csv",
+  "generation": "m4_prompt_ablation_gemini.py imported unchanged: published hybrid configuration (urgency-enum JSON schema, API-default sampling) for both arms",
+  "date": "2026-11-20"
+ },
+ "failed": {
+  "image_only": [],
+  "hybrid_full": []
+ },
+ "max_risk_score": {
+  "G0011503": 51.1,
+  "G0011590": 52.0,
+  "G0011873": 71.5,
+  "G0027048": 54.0,
+  "G0027799": 72.2,
+  "G0028002": 80.2,
+  "G0028271": 44.6,
+  "G0028274": 98.8,
+  "G0028417": 47.3,
+  "G0029081": 48.8,
+  "G0029320": 80.0,
+  "G0029605": 73.9,
+  "G0030285": 55.5,
+  "G0030289": 47.6,
+  "G0030687": 70.3,
+  "G0030970": 80.7,
+  "G0031367": 82.1,
+  "G0031591": 93.8,
+  "G0031652": 93.3,
+  "G0040980": 56.5,
+  "G0052190": 45.3,
+  "G0052398": 42.7,
+  "G0052464": 60.0,
+  "G0052787": 45.0,
+  "G0063629": 55.2,
+  "G0064185": 58.3,
+  "G0064482": 50.5,
+  "G0064488": 50.5,
+  "G0064499": 44.2,
+  "G0064852": 90.3,
+  "G0065300": 42.7,
+  "G0066028": 50.7,
+  "G0066421": 72.7,
+  "G0066561": 57.8,
+  "G0066579": 57.8,
+  "G0066612": 80.0,
+  "G0066619": 56.5,
+  "G0066629": 93.4,
+  "G0066641": 51.9,
+  "G0066651": 78.0,
+  "G0066887": 51.5,
+  "G0067037": 56.9,
+  "G0077960": 59.4,
+  "G0089433": 68.6,
+  "G0089830": 56.3,
+  "G0090163": 46.5,
+  "G0090220": 97.4,
+  "G0090391": 70.1,
+  "G0114967": 52.6,
+  "G0134508": 41.9
+ },
+ "rubric_urgency": {
+  "G0011503": "medium",
+  "G0011590": "medium",
+  "G0011873": "high",
+  "G0027048": "medium",
+  "G0027799": "high",
+  "G0028002": "critical",
+  "G0028271": "medium",
+  "G0028274": "critical",
+  "G0028417": "medium",
+  "G0029081": "medium",
+  "G0029320": "critical",
+  "G0029605": "high",
+  "G0030285": "medium",
+  "G0030289": "medium",
+  "G0030687": "high",
+  "G0030970": "critical",
+  "G0031367": "critical",
+  "G0031591": "critical",
+  "G0031652": "critical",
+  "G0040980": "medium",
+  "G0052190": "medium",
+  "G0052398": "medium",
+  "G0052464": "high",
+  "G0052787": "medium",
+  "G0063629": "medium",
+  "G0064185": "medium",
+  "G0064482": "medium",
+  "G0064488": "medium",
+  "G0064499": "medium",
+  "G0064852": "critical",
+  "G0065300": "medium",
+  "G0066028": "medium",
+  "G0066421": "high",
+  "G0066561": "medium",
+  "G0066579": "medium",
+  "G0066612": "critical",
+  "G0066619": "medium",
+  "G0066629": "critical",
+  "G0066641": "medium",
+  "G0066651": "high",
+  "G0066887": "medium",
+  "G0067037": "medium",
+  "G0077960": "medium",
+  "G0089433": "high",
+  "G0089830": "medium",
+  "G0090163": "medium",
+  "G0090220": "critical",
+  "G0090391": "high",
+  "G0114967": "medium",
+  "G0134508": "medium"
+ },
+ "num_potholes": {
+  "G0011503": 2,
+  "G0011590": 6,
+  "G0011873": 5,
+  "G0027048": 1,
+  "G0027799": 6,
+  "G0028002": 2,
+  "G0028271": 2,
+  "G0028274": 2,
+  "G0028417": 1,
+  "G0029081": 2,
+  "G0029320": 1,
+  "G0029605": 1,
+  "G0030285": 4,
+  "G0030289": 2,
+  "G0030687": 2,
+  "G0030970": 6,
+  "G0031367": 9,
+  "G0031591": 1,
+  "G0031652": 3,
+  "G0040980": 3,
+  "G0052190": 1,
+  "G0052398": 2,
+  "G0052464": 2,
+  "G0052787": 1,
+  "G0063629": 1,
+  "G0064185": 1,
+  "G0064482": 1,
+  "G0064488": 3,
+  "G0064499": 1,
+  "G0064852": 1,
+  "G0065300": 1,
+  "G0066028": 1,
+  "G0066421": 2,
+  "G0066561": 3,
+  "G0066579": 6,
+  "G0066612": 9,
+  "G0066619": 6,
+  "G0066629": 4,
+  "G0066641": 4,
+  "G0066651": 3,
+  "G0066887": 5,
+  "G0067037": 2,
+  "G0077960": 3,
+  "G0089433": 1,
+  "G0089830": 4,
+  "G0090163": 1,
+  "G0090220": 3,
+  "G0090391": 3,
+  "G0114967": 1,
+  "G0134508": 1
+ },
+ "results": {
+  "image_only": {
+   "G0027799": {
+    "warning_message": "Caution: Significant pavement damage and uneven surface detected ahead at the intersection. Prepare to slow down.",
+    "maneuver_suggestion": "Reduce speed significantly before reaching the stop line. Proceed slowly and with caution over the damaged area.",
+    "urgency_level": "high",
+    "reasoning": "The road surface immediately before the stop line shows extensive deterioration, including cracking, crumbling asphalt, and multiple shallow potholes. This damage covers a large portion of the travel lane and could cause a harsh jolt or loss of control if traversed at speed.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0027048": {
+    "warning_message": "Caution, uneven pavement detected ahead in the center of the road. Prepare to adjust course.",
+    "maneuver_suggestion": "Reduce speed and steer slightly to the left to avoid the defect in the center of the lane before the upcoming intersection.",
+    "urgency_level": "medium",
+    "reasoning": "A moderate-sized pothole or area of failed pavement is visible in the center of the driving lane. The defect shows signs of cracking and depression, which could cause a significant jolt to the vehicle if not avoided.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "5 mph"
+   },
+   "G0011590": {
+    "warning_message": "Caution, degraded pavement with a pothole detected directly ahead. Prepare to reduce speed.",
+    "maneuver_suggestion": "Reduce speed immediately and steer slightly to the right to avoid the pothole in the left portion of your lane.",
+    "urgency_level": "medium",
+    "reasoning": "A moderately sized pothole, appearing to contain water and debris, is located in the direct path of the left-side tires, approximately one to two car lengths ahead. The surrounding pavement also shows signs of widespread surface cracking and unevenness, indicating generally poor road condition.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0011503": {
+    "warning_message": "Caution: Uneven road surface detected ahead due to multiple pavement patches.",
+    "maneuver_suggestion": "Maintain current lane position and prepare for a potentially bumpy ride. A minor speed reduction may improve comfort.",
+    "urgency_level": "medium",
+    "reasoning": "The road surface visible in the vehicle's path shows numerous areas of discoloration and texture changes, indicative of extensive patching and repairs. While no single large pothole is immediately visible, this patchwork creates an uneven surface that can affect vehicle stability and ride comfort.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "5 mph"
+   },
+   "G0011873": {
+    "warning_message": "Caution, poor road surface ahead. Multiple potholes detected across the entire width of the road.",
+    "maneuver_suggestion": "Reduce speed immediately. Proceed with caution and steer to avoid the largest potholes centered in the lane.",
+    "urgency_level": "high",
+    "reasoning": "The road surface immediately ahead of the vehicle exhibits extensive deterioration, including a dense cluster of multiple medium-sized potholes. These defects are spread across the full width of the travel lane, making it difficult to avoid all of them and posing a significant risk of tire or suspension damage if traversed at normal speed.",
+    "affected_lanes": [
+     "center",
+     "right",
+     "left"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0028002": {
+    "warning_message": "Significant pavement hazard detected ahead. A large pothole is located directly in your lane of travel.",
+    "maneuver_suggestion": "Reduce speed immediately and steer slightly to the left to avoid the pothole.",
+    "urgency_level": "high",
+    "reasoning": "A large pothole with visible depth and broken edges is present in the center-right portion of the travel lane. The surrounding pavement also shows extensive alligator cracking, indicating a structurally weak road surface that poses a significant risk of damage to tires, wheels, or suspension.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0028271": {
+    "warning_message": "Caution, uneven road surface and pothole detected ahead. Be prepared to reduce speed.",
+    "maneuver_suggestion": "Reduce speed before reaching the intersection and position the vehicle to navigate around the depression located between the tracks.",
+    "urgency_level": "medium",
+    "reasoning": "A moderately sized pothole is visible in the center of the travel path, located between two embedded tram tracks. The surrounding asphalt shows signs of wear, cracking, and general unevenness, which could cause discomfort or affect vehicle control if transited at speed.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0028417": {
+    "warning_message": "Caution, uneven and cracked pavement detected on the upcoming curve. Prepare for a rough road surface.",
+    "maneuver_suggestion": "Reduce speed before entering the curve and maintain the current lane position. Avoid sharp steering adjustments.",
+    "urgency_level": "medium",
+    "reasoning": "The road surface displays extensive alligator cracking across the lane, indicating structural fatigue. A noticeable pavement depression and a small pothole are present in the center of the lane along the curve's path. The road edge also shows signs of deterioration with loose material.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0028274": {
+    "warning_message": "Significant pavement damage detected ahead. Prepare for a large pothole and an uneven road surface.",
+    "maneuver_suggestion": "Reduce speed immediately. Steer left to avoid the pothole in the right lane and cross the embedded tracks with caution.",
+    "urgency_level": "high",
+    "reasoning": "A large, deep pothole is visible in the right lane, located just ahead of the vehicle. The entire road is also crossed by embedded railroad tracks which create a very uneven and deteriorated surface, posing a hazard to vehicle suspension and tire integrity.",
+    "affected_lanes": [
+     "right",
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0029605": {
+    "warning_message": "Significant pothole detected ahead in the center of your lane. Caution is advised.",
+    "maneuver_suggestion": "Reduce speed and steer slightly to the right to safely bypass the pavement defect.",
+    "urgency_level": "high",
+    "reasoning": "A moderately sized pothole with distinct, broken edges is visible in the near-field of the vehicle's path. The defect appears deep enough to cause a significant jolt or potential tire/suspension damage if hit at speed, necessitating an avoidance maneuver.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0029320": {
+    "warning_message": "Critical Pothole Hazard Ahead. Immediate maneuver required to avoid vehicle damage.",
+    "maneuver_suggestion": "Reduce speed immediately. Steer left to position the vehicle towards the center-left of the lane to bypass the large pothole.",
+    "urgency_level": "critical",
+    "reasoning": "A large and apparently deep pothole is located in the immediate foreground, directly in the right wheel path of the vehicle. Impacting this defect at speed poses a severe risk of tire, wheel, and suspension damage, requiring an immediate avoidance action.",
+    "affected_lanes": [
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0029081": {
+    "warning_message": "Caution, uneven pavement with multiple potholes detected ahead. Prepare to adjust speed and steering.",
+    "maneuver_suggestion": "Reduce speed and adjust position within the lane to navigate around the series of potholes located in the center of the road.",
+    "urgency_level": "medium",
+    "reasoning": "The road surface shows at least two moderate-sized potholes in the direct path of travel at varying distances. The overall pavement appears uneven, increasing the risk of tire or suspension impact if approached at normal speed.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0030289": {
+    "warning_message": "Caution, multiple potholes and uneven pavement detected at the intersection ahead. Prepare to reduce speed.",
+    "maneuver_suggestion": "Reduce speed before entering the intersection and steer slightly left within your lane to avoid the most significant defects on the right side.",
+    "urgency_level": "medium",
+    "reasoning": "The image shows several moderate-sized potholes located in the center and right portions of the immediate travel lane. The pavement surface appears generally worn and uneven, and the potholes are large enough to cause a jarring impact or potential tire damage if hit at normal speed.",
+    "affected_lanes": [
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0030687": {
+    "warning_message": "Caution, degraded pavement ahead. A pothole and uneven surface are in your direct path.",
+    "maneuver_suggestion": "Reduce speed and steer slightly to the right within the lane to avoid the pothole approximately 50 feet ahead.",
+    "urgency_level": "medium",
+    "reasoning": "A moderately sized pothole is visible in the left-center of the travel lane. Immediately following it, a dark, transverse line suggests a sealed crack or utility cut that has created an uneven depression across the road surface. These defects present a clear risk of a harsh impact.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0030285": {
+    "warning_message": "Caution, uneven pavement and a pothole detected ahead. Be prepared for a rough surface, especially in the upcoming intersection.",
+    "maneuver_suggestion": "Reduce speed before entering the intersection. Maintain your current lane and be aware of a pothole on the right side of the intersection area.",
+    "urgency_level": "medium",
+    "reasoning": "A long, uneven asphalt patch is visible in the current lane of travel. Additionally, a moderate-sized, circular pothole is present on the right side of the upcoming intersection. These defects suggest deteriorating pavement that could cause vehicle instability or discomfort if traversed at normal speed.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0030970": {
+    "warning_message": "Significant pavement damage detected ahead. Prepare to reduce speed and maneuver around multiple potholes.",
+    "maneuver_suggestion": "Reduce speed immediately. Steer slightly to the right within your lane to avoid the cluster of potholes in the center and left portions of the road.",
+    "urgency_level": "high",
+    "reasoning": "The assessment is based on a cluster of multiple potholes and extensive fatigue cracking visible in the immediate path of the vehicle. The defects are concentrated in the center and left side of the lane and some appear to be holding water, suggesting significant depth that could damage a vehicle's tire or suspension if hit at speed.",
+    "affected_lanes": [
+     "center",
+     "left"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0031367": {
+    "warning_message": "Caution, significant pavement damage ahead. Multiple potholes are present in your lane.",
+    "maneuver_suggestion": "Reduce speed immediately. Steer to straddle the potholes located in the center and right side of the lane.",
+    "urgency_level": "high",
+    "reasoning": "The road surface in the immediate path of the vehicle shows extensive deterioration, including multiple medium-to-large potholes and significant cracking. The defects are clustered and appear deep enough to cause discomfort or potential vehicle damage if hit at speed.",
+    "affected_lanes": [
+     "right",
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0031591": {
+    "warning_message": "Significant pothole detected in the center of the lane ahead. A maneuver is recommended to avoid impact.",
+    "maneuver_suggestion": "Reduce speed and shift slightly to the right side of the lane to safely bypass the pavement defect.",
+    "urgency_level": "high",
+    "reasoning": "A moderately sized pothole with visible depth and broken asphalt is present in the direct path of travel, approximately 50-70 meters ahead. Impacting this defect at speed could potentially cause tire or suspension damage.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0031652": {
+    "warning_message": "Significant road damage detected ahead. Multiple potholes are present in the upcoming curve.",
+    "maneuver_suggestion": "Reduce speed immediately and steer towards the left side of the lane to navigate around the cluster of potholes.",
+    "urgency_level": "high",
+    "reasoning": "The image shows a cluster of several moderate-to-large potholes in the center-right portion of the travel lane. The defects appear to have notable depth and are situated within a curve, increasing the risk of vehicle damage or loss of control if approached at normal speed.",
+    "affected_lanes": [
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0040980": {
+    "warning_message": "Minor pavement defect detected on the right side of the road ahead. Exercise normal caution.",
+    "maneuver_suggestion": "Maintain current lane position and speed. Be aware of a small surface irregularity on the right side of the road.",
+    "urgency_level": "low",
+    "reasoning": "A small, shallow pavement depression is visible near a manhole cover on the right side of the road, just before the painted stop line. The defect is minor and localized, and does not appear to pose a significant risk to vehicle stability or tire damage at normal speeds.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "maintain speed"
+   },
+   "G0052190": {
+    "warning_message": "Uneven pavement surface detected ahead. Proceed with awareness.",
+    "maneuver_suggestion": "Maintain current lane and speed. Be prepared for a slightly rough ride.",
+    "urgency_level": "low",
+    "reasoning": "The road surface exhibits minor signs of wear, including small cracks and a slightly uneven texture. No significant potholes or large, abrupt defects are visible in the vehicle's immediate path. The overall condition suggests minor surface deterioration that does not require an evasive maneuver.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "maintain speed"
+   },
+   "G0052398": {
+    "warning_message": "Caution, widespread pavement damage and uneven surfaces ahead. Reduce speed and proceed with care.",
+    "maneuver_suggestion": "Reduce speed significantly to navigate the damaged section. The defects cover the entire road, so lane changes will not offer a smoother path.",
+    "urgency_level": "high",
+    "reasoning": "The road surface ahead shows extensive and continuous pavement deterioration. There are numerous depressions, cracks, and uneven patches across the entire visible width of the road, creating a rough and potentially hazardous driving surface.",
+    "affected_lanes": [
+     "center",
+     "right",
+     "left"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0052464": {
+    "warning_message": "Caution: The road surface ahead is severely degraded and uneven across its entire width. Prepare for rough conditions.",
+    "maneuver_suggestion": "Reduce speed significantly before proceeding. Stay centered and be prepared to navigate around deeper depressions.",
+    "urgency_level": "high",
+    "reasoning": "The image shows a road with widespread and advanced pavement deterioration. The top asphalt layer appears to be mostly worn away, leaving a rough, inconsistent surface with numerous shallow potholes, cracks, and loose aggregate. These defects span the entire traversable width of the road, posing a significant risk to vehicle suspension and tire damage at normal speeds.",
+    "affected_lanes": [
+     "left",
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0052787": {
+    "warning_message": "Caution, extensive road surface damage detected ahead. The pavement is highly uneven across all lanes.",
+    "maneuver_suggestion": "Reduce speed significantly and proceed with caution. Do not swerve, as hazards are widespread.",
+    "urgency_level": "high",
+    "reasoning": "The road surface shows widespread pavement deterioration, including numerous uneven patches, depressions, and cracking across the entire width of the road. The defects are not isolated, making avoidance by changing lane position impractical and necessitating a significant speed reduction for safety.",
+    "affected_lanes": [
+     "center",
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0064185": {
+    "warning_message": "Pavement hazard detected ahead. A large pothole is in the center of your travel lane.",
+    "maneuver_suggestion": "Reduce speed immediately. Steer slightly to the right to position your wheels around the defect.",
+    "urgency_level": "high",
+    "reasoning": "A large pothole is visible in the center of the roadway, directly in the vehicle's immediate path. The defect's size and position present a significant risk for tire or suspension damage if traversed at speed, requiring a deliberate maneuver to avoid.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0063629": {
+    "warning_message": "Significant pavement damage detected ahead. A large pothole is in your direct path of travel.",
+    "maneuver_suggestion": "Shift position slightly to the left within the current lane to avoid impact. Reduce speed as a precaution.",
+    "urgency_level": "high",
+    "reasoning": "A large, deep pothole is visible in the right-center portion of the travel lane. The road's sub-base layer appears to be exposed, indicating a significant depth that could cause tire or suspension damage if hit at speed. Multiple other patched areas are also visible, suggesting overall poor pavement condition.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0064482": {
+    "warning_message": "Caution, degraded pavement ahead. Multiple potholes and uneven surfaces are present in your lane.",
+    "maneuver_suggestion": "Reduce speed and prepare to maneuver around defects. The most significant potholes are in the center and right side of the lane.",
+    "urgency_level": "medium",
+    "reasoning": "The road surface is visibly deteriorated, with several small to medium-sized potholes and patched areas apparent in the direct path of travel. These defects are distributed across the lane, requiring driver caution and a speed reduction to navigate safely and prevent potential tire or suspension damage.",
+    "affected_lanes": [
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0064488": {
+    "warning_message": "High-severity pavement damage detected ahead. Reduce speed and prepare to maneuver around the hazardous area.",
+    "maneuver_suggestion": "Immediately reduce speed significantly. The main cluster of potholes is in the center-right of the road; steer to the left to find the clearest path.",
+    "urgency_level": "high",
+    "reasoning": "The analysis identifies a large, dense cluster of interconnected potholes and severe surface degradation directly in the vehicle's path. The defects are numerous and appear deep enough to pose a significant risk of damage to tires, wheels, or suspension components, or cause potential loss of vehicle control if hit at moderate speed.",
+    "affected_lanes": [
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0064499": {
+    "warning_message": "Caution, poor road surface ahead. The road appears unpaved and is highly uneven.",
+    "maneuver_suggestion": "Reduce speed significantly and proceed with caution. Stay near the center of the road as the edges may be unstable.",
+    "urgency_level": "high",
+    "reasoning": "The road surface is severely deteriorated or unpaved across its entire width. The pavement is uneven, with loose material visible, creating a continuous hazard that could affect vehicle control and suspension rather than presenting a single pothole to avoid.",
+    "affected_lanes": [
+     "center",
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0064852": {
+    "warning_message": "Caution: The road surface ahead is severely degraded and uneven across its entire width. Proceed with care.",
+    "maneuver_suggestion": "Reduce speed significantly. Stay toward the center of the road to allow more space to maneuver around the worst defects.",
+    "urgency_level": "high",
+    "reasoning": "The analysis is based on visual observation of widespread pavement deterioration. The road surface exhibits multiple patches, shallow potholes, and an overall uneven texture across the entire drivable area. The road edges are poorly defined and crumbling, increasing the hazard.",
+    "affected_lanes": [
+     "left",
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0065300": {
+    "warning_message": "Pothole and uneven pavement detected ahead. Caution is advised.",
+    "maneuver_suggestion": "Reduce speed immediately and adjust position slightly to the right to avoid the upcoming road surface defect.",
+    "urgency_level": "high",
+    "reasoning": "A significant pothole or pavement depression is visible in the center-left portion of the travel lane, located directly in the vehicle's path. The defect's size and depth are difficult to fully assess due to shadows cast by trees, increasing the potential hazard. The overall road surface appears worn and uneven.",
+    "affected_lanes": [
+     "center",
+     "left"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0066028": {
+    "warning_message": "Uneven road surface and a pothole detected in the center of the lane ahead. Please proceed with caution.",
+    "maneuver_suggestion": "Shift slightly to the right within the current lane to avoid the road defect. Consider a moderate speed reduction before reaching the hazard.",
+    "urgency_level": "medium",
+    "reasoning": "The image shows a prominent, discolored pavement patch and an adjacent pothole developing on the faded center line directly in the vehicle's path. The defect appears to be of moderate size and depth, potentially causing a significant jolt or tire impact if not avoided.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0066421": {
+    "warning_message": "Caution, moderate pothole detected ahead in the center-right of the lane.",
+    "maneuver_suggestion": "Reduce speed and adjust steering slightly to the left to avoid the pavement defect.",
+    "urgency_level": "medium",
+    "reasoning": "A moderately-sized pothole with visible surface degradation is present in the vehicle's direct travel path, approximately 40 feet ahead. The defect is large enough to cause a jarring impact if struck at the current speed.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0066579": {
+    "warning_message": "Severe road degradation ahead. Multiple large potholes detected across the roadway.",
+    "maneuver_suggestion": "Reduce speed immediately and proceed with caution. Steer to avoid the largest potholes where possible.",
+    "urgency_level": "high",
+    "reasoning": "The asphalt road surface is severely degraded, with numerous large and apparently deep potholes visible in the direct path of travel. These defects cover a significant portion of the lane width, requiring a significant reduction in speed to navigate safely.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0066561": {
+    "warning_message": "High-risk pavement damage ahead. Multiple large potholes are present across the entire road surface.",
+    "maneuver_suggestion": "Reduce speed immediately and proceed with extreme caution. Steer to avoid the largest potholes, particularly those containing water.",
+    "urgency_level": "high",
+    "reasoning": "The road surface is severely degraded with numerous, closely-spaced potholes of significant size and unknown depth. The defects span the entire width of the road, making avoidance difficult. The presence of standing water in some potholes masks the true hazard level to the vehicle's suspension and tires.",
+    "affected_lanes": [
+     "left",
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0066629": {
+    "warning_message": "Severe pavement damage detected ahead. Reduce speed significantly and prepare to maneuver.",
+    "maneuver_suggestion": "Reduce speed immediately. Steer to the left side of the road to avoid the large cluster of potholes concentrated on the right.",
+    "urgency_level": "high",
+    "reasoning": "The road surface ahead shows extensive deterioration, with a large, concentrated cluster of multiple potholes and missing asphalt on the right side of the road. The defects appear to be of significant size and potential depth, posing a high risk of vehicle damage or loss of control if not navigated carefully at a low speed.",
+    "affected_lanes": [
+     "right",
+     "left"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0066619": {
+    "warning_message": "Severe road damage ahead. Multiple large potholes are present across the entire road surface.",
+    "maneuver_suggestion": "Reduce speed immediately to under 10 mph. Proceed with extreme caution and carefully navigate around the deepest potholes.",
+    "urgency_level": "high",
+    "reasoning": "The road ahead shows extensive pavement deterioration with numerous large, clustered potholes of varying depths. The defects are spread across the entire width of the travel path, making it difficult to avoid them completely and posing a significant risk of tire, wheel, or suspension damage.",
+    "affected_lanes": [
+     "left",
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "25 mph"
+   },
+   "G0066612": {
+    "warning_message": "Caution: Severe and widespread pavement damage detected on the road ahead. Immediate speed reduction is required.",
+    "maneuver_suggestion": "Reduce speed to 10-15 mph immediately. The entire road surface is affected, so navigate carefully through the damaged sections rather than attempting to swerve.",
+    "urgency_level": "high",
+    "reasoning": "The visual assessment indicates the entire road surface is in a state of severe disrepair. There are multiple large, deep potholes and extensive areas of broken and missing pavement across the full width of the road, beginning in the immediate foreground and continuing into the distance. The damage is unavoidable by lane changes.",
+    "affected_lanes": [
+     "left",
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "25 mph"
+   },
+   "G0066641": {
+    "warning_message": "Severe road surface damage detected ahead. The pavement is extremely uneven and broken across the entire roadway.",
+    "maneuver_suggestion": "Reduce speed immediately and proceed with extreme caution. Steer to navigate around the largest areas of missing pavement, which are concentrated in the center and right portions of the road.",
+    "urgency_level": "high",
+    "reasoning": "The image shows a prolonged section of road with severe and widespread pavement failure. Large patches of the top surface are completely gone, exposing a rough, uneven sub-layer. This condition creates numerous hazards, including potholes and abrupt surface changes, posing a high risk of vehicle damage or loss of control at normal speeds.",
+    "affected_lanes": [
+     "center",
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0066651": {
+    "warning_message": "Caution: Poor road surface detected ahead. Multiple large potholes require immediate speed reduction and careful navigation.",
+    "maneuver_suggestion": "Reduce speed to 10 mph or less immediately. Steer carefully to maneuver around the cluster of potholes concentrated in the center and left portions of the lane.",
+    "urgency_level": "high",
+    "reasoning": "The image shows a section of severely deteriorated asphalt pavement. There are multiple large, deep-appearing potholes clustered directly in the vehicle's path, starting in the near foreground. The pavement is broken through to the aggregate base, indicating a significant hazard that could cause tire, wheel, or suspension damage if traversed at speed.",
+    "affected_lanes": [
+     "center",
+     "left"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0066887": {
+    "warning_message": "Caution, multiple potholes and uneven pavement detected in the lane ahead. Prepare to adjust course and speed.",
+    "maneuver_suggestion": "When safe to do so, shift vehicle position towards the center line to avoid the cluster of defects in the right portion of the lane. Reduce speed.",
+    "urgency_level": "high",
+    "reasoning": "The road surface ahead contains a cluster of multiple, medium-sized potholes located primarily in the right lane. The defects appear to be significant enough to cause a jarring impact or potential tire damage, necessitating a maneuver to avoid them.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0067037": {
+    "warning_message": "Significant road surface deterioration detected ahead. Proceed with caution and prepare to maneuver.",
+    "maneuver_suggestion": "Reduce speed immediately. Steer slightly to the right to avoid the cluster of potholes in the left portion of the road.",
+    "urgency_level": "high",
+    "reasoning": "Multiple medium-to-large potholes are clustered in the immediate path of travel, primarily in the left lane. The pavement appears broken and uneven, posing a significant risk for tire, wheel, or suspension damage if traversed at normal speed.",
+    "affected_lanes": [
+     "left"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0089433": {
+    "warning_message": "Pavement damage detected ahead in your lane. Proceed with caution as you approach the stop sign.",
+    "maneuver_suggestion": "Reduce speed and steer slightly to the left to avoid the pothole located in the center of the road before the speed bumps.",
+    "urgency_level": "medium",
+    "reasoning": "A moderately-sized pothole is visible in the center of the travel lane. The defect is located directly in the vehicle's path, just before a set of speed bumps and a stop sign. Driving over it could cause a significant jolt and potential suspension or tire stress.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0089830": {
+    "warning_message": "Caution, widespread uneven pavement and multiple road surface defects detected ahead.",
+    "maneuver_suggestion": "Reduce speed before entering the curved section of the road. Maintain a central position as defects cover the entire road surface.",
+    "urgency_level": "medium",
+    "reasoning": "The road surface ahead shows significant signs of deterioration, including numerous shallow depressions, patches, and uneven areas. These defects are spread across the entire width of the road, making it impossible to maneuver around them.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "10 mph"
+   },
+   "G0077960": {
+    "warning_message": "High-impact hazard detected. Severe pavement damage is directly ahead in your lane.",
+    "maneuver_suggestion": "Reduce speed immediately to below 15 mph. Proceed with extreme caution, steering to avoid the largest potholes which are concentrated in the center and right side of the lane.",
+    "urgency_level": "high",
+    "reasoning": "The road surface ahead exhibits extensive and severe deterioration. There are multiple large, deep-appearing potholes clustered together across the entire travel lane. The density and size of the defects present a significant risk of tire, wheel, or suspension damage and potential loss of vehicle control if approached at normal speed.",
+    "affected_lanes": [
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "25 mph"
+   },
+   "G0090163": {
+    "warning_message": "Caution, uneven road surface with multiple potholes detected ahead. Prepare to reduce speed.",
+    "maneuver_suggestion": "Reduce speed significantly and proceed with care through the central part of the lane. Avoid sudden steering changes.",
+    "urgency_level": "high",
+    "reasoning": "The road surface appears to be unpaved or severely deteriorated, featuring multiple shallow to medium-depth potholes and uneven ground across the entire traversable area. The condition persists for the visible distance between two rows of parked cars, requiring sustained cautious driving.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0090220": {
+    "warning_message": "Severe road surface damage detected ahead. Reduce speed immediately and proceed with extreme caution.",
+    "maneuver_suggestion": "Reduce speed to below 15 mph. The damage spans the entire road, so stay centered in your lane and do not swerve.",
+    "urgency_level": "high",
+    "reasoning": "The entire road surface visible is in a state of severe disrepair, exhibiting extensive cracking, multiple potholes, and an extremely uneven surface. The damage is not isolated to one area but covers the full width of the road, making it impossible to avoid by changing lanes.",
+    "affected_lanes": [
+     "left",
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0114967": {
+    "warning_message": "Caution, pavement defect detected ahead in the center of the lane. Prepare for a minor maneuver.",
+    "maneuver_suggestion": "Shift slightly to the right within your lane to avoid the pothole directly ahead. A minor speed reduction is recommended.",
+    "urgency_level": "medium",
+    "reasoning": "A medium-sized pothole with surrounding pavement deterioration is visible in the center of the travel lane, directly in the vehicle's immediate path. Its size and position warrant caution to avoid a significant jolt or potential tire damage.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "5 mph"
+   },
+   "G0090391": {
+    "warning_message": "High-severity pavement damage detected ahead. Prepare to slow down significantly.",
+    "maneuver_suggestion": "Reduce speed immediately and proceed slowly through the upcoming section. The damage is widespread across the lane, so steer carefully through the least damaged path.",
+    "urgency_level": "high",
+    "reasoning": "The road surface immediately in the vehicle's path contains multiple large, clustered potholes and severe asphalt degradation. The defects are numerous and cover most of the lane width, making it difficult to avoid them completely by swerving.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0134508": {
+    "warning_message": "Caution, uneven and worn pavement surface detected ahead as you approach the intersection.",
+    "maneuver_suggestion": "Maintain your lane and be prepared for a slightly rough ride. Reduce speed normally as you approach the stop sign.",
+    "urgency_level": "low",
+    "reasoning": "The asphalt surface in the immediate foreground, particularly in the shaded area before the stop line, shows signs of surface wear and aggregate loss, creating a coarse and uneven texture. There are no large, deep, or clearly defined potholes that would require an immediate evasive maneuver. The condition is minor and represents general pavement deterioration.",
+    "affected_lanes": [
+     "center"
+    ],
+    "recommended_speed_reduction": "maintain speed"
+   }
+  },
+  "hybrid_full": {
+   "G0011503": {
+    "warning_message": "Multiple minor potholes ahead in both wheel paths. Reduce speed to cross them safely.",
+    "maneuver_suggestion": "Maintain current lane position and reduce speed to approximately 20 mph. Do not swerve.",
+    "urgency_level": "medium",
+    "reasoning": "Two low-depth potholes are detected at near distance, directly in the left and right wheel paths, with medium risk scores (51.1 and 44.4). The image confirms the road ahead is clear of immediate traffic, making a controlled speed reduction the safest option over an evasive steering maneuver.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0011590": {
+    "warning_message": "Multiple minor potholes are in your path. Reduce speed for this section of rough road.",
+    "maneuver_suggestion": "Reduce speed to 15 mph and steer toward the center of the lane to minimize wheel impact.",
+    "urgency_level": "medium",
+    "reasoning": "Multiple low-depth potholes are detected at near distance in both the left and right wheel paths, with risk scores up to 52.0. The image confirms a cluster of defects immediately ahead, making avoidance impractical. A moderate speed reduction is the safest action to minimize impact and ensure comfort over the uneven surface.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0011873": {
+    "warning_message": "Significant road damage ahead. Multiple potholes are in both wheel paths.",
+    "maneuver_suggestion": "Reduce speed to 15 mph immediately. Steer to keep the vehicle centered in the lane to straddle the most severe hazards.",
+    "urgency_level": "high",
+    "reasoning": "A medium-depth pothole with a high risk score of 71.5 is at a near distance in the left wheel path. The image and data confirm multiple additional medium-risk potholes in both wheel paths, making a simple evasive steer unsafe. A significant speed reduction is necessary to safely navigate the damaged area.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce to 15 mph"
+   },
+   "G0027048": {
+    "warning_message": "Moderate pothole hazard ahead in the right wheel path. A minor steering adjustment is required.",
+    "maneuver_suggestion": "Steer slightly to the left to avoid the pothole. Reduce speed to 15 mph.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is detected at a near distance, directly in the vehicle's right wheel path, resulting in a medium risk score of 54. Visual analysis confirms the pothole's location and that there is a clear, safe path to the left for avoidance.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0028002": {
+    "warning_message": "Critical pothole hazard directly ahead. Immediate evasive action is required.",
+    "maneuver_suggestion": "Steer left now to avoid the pothole. If unable to steer, brake hard immediately.",
+    "urgency_level": "critical",
+    "reasoning": "A high-depth pothole with a critical risk score of 80.2 is detected at near distance, directly in the right wheel path. The image confirms a large, severe road defect with no time for a gradual maneuver. The lane to the left is visually clear, making an immediate evasive steer the recommended action.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce to 10 mph if avoidance is impossible"
+   },
+   "G0027799": {
+    "warning_message": "Significant potholes detected across the lane. Reduce speed immediately and steer slightly right.",
+    "maneuver_suggestion": "Reduce speed to 15 mph and steer slightly to the right, positioning the vehicle between the largest hazards.",
+    "urgency_level": "high",
+    "reasoning": "A high-risk (72.2/100) medium-depth pothole is directly in the left wheel path at near distance, requiring immediate action. The visibly degraded road surface also contains multiple medium-risk potholes on the right, making a slight rightward shift combined with significant speed reduction the safest maneuver to mitigate impact.",
+    "affected_lanes": [
+     "left",
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0028271": {
+    "warning_message": "Uneven road surface ahead with minor potholes detected in both wheel paths. Proceed with caution.",
+    "maneuver_suggestion": "Reduce speed moderately and make slight steering adjustments to minimize impact.",
+    "urgency_level": "medium",
+    "reasoning": "Two low-depth potholes are detected at a far distance, with the highest risk score being 44.6 (Medium). The visual context shows a generally worn road surface with old tracks. The ample distance allows for a safe, minor speed reduction and steering adjustment rather than an evasive maneuver.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce speed by 5-10 mph"
+   },
+   "G0028274": {
+    "warning_message": "Critical pothole hazard directly ahead. Take immediate evasive action now.",
+    "maneuver_suggestion": "Steer left immediately to avoid the large pothole in the right wheel path. If avoidance is not possible, brake hard.",
+    "urgency_level": "critical",
+    "reasoning": "A high-depth pothole with a critical risk score of 98.8 is at near distance (under 10m) and directly in the right wheel path. Visual assessment confirms the hazard's large size and proximity, requiring an emergency evasive maneuver to prevent severe vehicle damage. The path to the left appears clear.",
+    "affected_lanes": [
+     "right",
+     "left"
+    ],
+    "recommended_speed_reduction": "Reduce to 10 mph if avoidance is impossible"
+   },
+   "G0028417": {
+    "warning_message": "Pothole ahead in left wheel path. Prepare for a slight adjustment.",
+    "maneuver_suggestion": "Steer slightly to the right to position the hazard between the wheels. Reduce speed by 5 mph as you approach the curve.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is detected at near distance in the left wheel path, resulting in a medium risk score of 47.3. The visual scene shows a clear path with no oncoming traffic, allowing for a safe, minor steering correction to the right within the lane to avoid the impact.",
+    "affected_lanes": [
+     "left"
+    ],
+    "recommended_speed_reduction": "Reduce speed by 5 mph"
+   },
+   "G0029081": {
+    "warning_message": "Multiple minor potholes ahead on the right side of your lane. Prepare to adjust position.",
+    "maneuver_suggestion": "Steer slightly to the left within the lane to avoid the road defects. Reduce speed moderately.",
+    "urgency_level": "medium",
+    "reasoning": "Two low-depth potholes are detected at a near distance, with one directly in the right wheel path, resulting in medium risk scores (~48/100). The visual scene confirms these hazards and shows that the left side of the lane is clear, allowing for a safe avoidance maneuver without changing lanes.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "25 mph"
+   },
+   "G0029320": {
+    "warning_message": "Critical pothole hazard directly ahead. Take immediate evasive action.",
+    "maneuver_suggestion": "Steer left immediately to position the pothole between your wheels. If unable to steer, brake firmly to reduce speed below 10 mph before impact.",
+    "urgency_level": "critical",
+    "reasoning": "A medium-depth pothole is detected at a near distance directly in the right wheel path, resulting in a critical risk score of 80/100. The visual scene confirms the hazard's immediate proximity and shows a clear path to the left, allowing for an evasive maneuver.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce to 10 mph if avoidance is not possible"
+   },
+   "G0029605": {
+    "warning_message": "High-risk pothole detected ahead in your left wheel path. Prepare to maneuver right.",
+    "maneuver_suggestion": "Immediately shift right within the lane to position the pothole between the wheels. Reduce speed to 15 mph.",
+    "urgency_level": "high",
+    "reasoning": "A medium-depth pothole is located in the left wheel path at a near distance, resulting in a high risk score of 73.9. The visual scene confirms there is ample clear space to the right for a safe and immediate avoidance maneuver, preventing potential tire or suspension damage.",
+    "affected_lanes": [
+     "left"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0030285": {
+    "warning_message": "Multiple road defects ahead on both sides of the lane. Stay centered and prepare to reduce speed.",
+    "maneuver_suggestion": "Maintain a central lane position to navigate between hazards. Reduce speed moderately as you approach the intersection.",
+    "urgency_level": "medium",
+    "reasoning": "A medium-risk pothole (Risk Score 55.5) is detected at near distance on the far right of the lane. Additional low-risk defects are on the far left. While none are directly in the wheel path, their close proximity and spread across the lane warrant caution and a speed reduction to ensure a safe path through the center.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0030687": {
+    "warning_message": "High-risk potholes ahead in both wheel paths. Reduce speed immediately.",
+    "maneuver_suggestion": "Brake to reduce speed to 15 mph. Maintain current lane position and steer straight to pass over hazards.",
+    "urgency_level": "high",
+    "reasoning": "A medium-depth pothole (Risk Score 70.3) is in the left wheel path and a low-depth pothole is in the right, both at near distance (<10m). Visual analysis confirms there is no clear path to steer around both hazards, making significant speed reduction the only safe maneuver to mitigate potential vehicle damage.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0030289": {
+    "warning_message": "Multiple minor potholes detected ahead on the right. Adjust steering to the left.",
+    "maneuver_suggestion": "Shift slightly to the left within the current lane to position the right-side wheels away from the hazards. Reduce speed moderately.",
+    "urgency_level": "medium",
+    "reasoning": "Two low-depth potholes are detected at a near distance, with one directly in the right wheel path (Risk Score 47.6). The visual scene confirms these are shallow defects and the lane is clear to the left for avoidance. Urgency is medium due to the immediate proximity requiring a steering adjustment, though the risk of significant vehicle damage is low.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "25 mph"
+   },
+   "G0030970": {
+    "warning_message": "Critical hazard ahead. Multiple severe potholes detected across the left side of your lane.",
+    "maneuver_suggestion": "Shift to the far right side of the lane immediately and reduce speed to 15 mph.",
+    "urgency_level": "critical",
+    "reasoning": "A critical risk pothole (Risk Score 80.7) with high depth is at near distance, combined with multiple other high and medium risk potholes in the left wheel path. Visual assessment confirms a cluster of severe road defects on the left, making an immediate shift to the clearer right side of the lane necessary to avoid significant vehicle damage.",
+    "affected_lanes": [
+     "left",
+     "center"
+    ],
+    "recommended_speed_reduction": "Reduce to 15 mph"
+   },
+   "G0031367": {
+    "warning_message": "Critical pothole hazard directly ahead. Take immediate evasive action.",
+    "maneuver_suggestion": "Immediately steer left to avoid the cluster of potholes in the right wheel path. Reduce speed to 15 mph.",
+    "urgency_level": "critical",
+    "reasoning": "A critical, high-depth pothole with a risk score of 82.1 is detected in the right wheel path at near distance (<10m). Visual inspection confirms a series of severe potholes directly ahead, making a leftward shift the only viable avoidance maneuver, especially considering the person sitting on the right-hand shoulder.",
+    "affected_lanes": [
+     "center",
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce to 15 mph"
+   },
+   "G0031591": {
+    "warning_message": "Critical road hazard directly ahead in your path. Take immediate action.",
+    "maneuver_suggestion": "Steer left immediately to avoid the hazard. If unable to steer, brake hard and reduce speed to under 10 mph.",
+    "urgency_level": "critical",
+    "reasoning": "A high-depth pothole is detected at near distance directly in the right wheel path, resulting in a critical risk score of 93.8. The image confirms a large, deep hazard with insufficient time for a standard maneuver, posing a high risk of tire blowout or suspension damage. An emergency evasive action is required.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce to 10 mph if avoidance is impossible"
+   },
+   "G0031652": {
+    "warning_message": "Critical hazard. Multiple severe potholes directly in your path. Take immediate action.",
+    "maneuver_suggestion": "If the left shoulder is clear, steer left immediately to avoid. Otherwise, apply emergency braking to minimize impact speed.",
+    "urgency_level": "critical",
+    "reasoning": "Two potholes with critical risk scores (93.3 and 88.4) are detected at near distance with high depth, directly in the right wheel path. The image visually confirms a cluster of large, deep hazards that pose an immediate and severe risk of vehicle damage or loss of control.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce to under 10 mph if avoidance is impossible"
+   },
+   "G0040980": {
+    "warning_message": "Multiple road defects detected ahead on the right side of your lane. Please adjust your position.",
+    "maneuver_suggestion": "Maintain your current lane and shift the vehicle slightly to the left. Reduce speed to 25 mph as a precaution.",
+    "urgency_level": "medium",
+    "reasoning": "A medium-depth pothole is located at a near distance with a risk score of 56.5. Visually, the image confirms that this and two other minor potholes are clustered on the far right side of the lane, outside the direct wheel path. A slight leftward shift within the lane provides a clear path, making a more aggressive maneuver unnecessary.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "25 mph"
+   },
+   "G0052190": {
+    "warning_message": "Minor road defect ahead in your right wheel path. A slight steering adjustment is recommended.",
+    "maneuver_suggestion": "Shift position slightly to the left within the current lane to avoid the hazard.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is detected at a far distance directly in the right wheel path, yielding a medium risk score of 45.3. The road ahead is clear, allowing ample time for a simple and safe steering maneuver to avoid impact without needing to reduce speed.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Maintain speed"
+   },
+   "G0052398": {
+    "warning_message": "Uneven road surface ahead. Minor potholes detected in the right wheel path.",
+    "maneuver_suggestion": "Steer slightly to the left within your lane to avoid the road defects.",
+    "urgency_level": "medium",
+    "reasoning": "Two low-depth potholes are detected at a far distance in the right wheel path, with risk scores of 40.1 and 42.7, classifying them as medium severity. The image confirms the road is generally uneven but there is a clear, smoother path to the left, allowing for a simple steering adjustment without braking.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Maintain speed"
+   },
+   "G0052464": {
+    "warning_message": "High-risk potholes detected in your left wheel path. Immediate maneuver required.",
+    "maneuver_suggestion": "Steer slightly right to position the potholes between your wheels and reduce speed to 15 mph.",
+    "urgency_level": "high",
+    "reasoning": "Two potholes are detected in the left wheel path at near distance, with the primary hazard rated at a high risk score of 60.0. The combination of close proximity and direct path requires an immediate maneuver. Visual assessment confirms the right side of the lane is a safer path for traversal.",
+    "affected_lanes": [
+     "left"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0052787": {
+    "warning_message": "Uneven road surface ahead in the left wheel path. Prepare to adjust position.",
+    "maneuver_suggestion": "Shift slightly to the right within the lane to avoid the hazard. Reduce speed to 20 mph.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is detected in the left wheel path at a near distance (0-10m), resulting in a medium risk score of 45/100. The visual context confirms a generally degraded road surface, but there is sufficient space to the right for a safe, minor avoidance maneuver.",
+    "affected_lanes": [
+     "left"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0063629": {
+    "warning_message": "Pothole detected in the right side of your lane. Prepare to adjust your position.",
+    "maneuver_suggestion": "Steer slightly left within the lane to avoid the hazard. Reduce speed to 25 mph as a precaution.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is located directly in the near-field right wheel path, corresponding to a medium risk score of 55.2. Visual inspection confirms the pothole's position and that the adjacent space to the left within the lane is clear for a safe avoidance maneuver.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "25 mph"
+   },
+   "G0064185": {
+    "warning_message": "Pothole ahead in your right wheel path. Prepare for a minor steering adjustment.",
+    "maneuver_suggestion": "Steer slightly left to position the pothole between the wheels. Reduce speed moderately.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is detected in the near distance, directly in the right wheel path, corresponding to a medium risk score of 58.3. The visual scene confirms the road is clear, allowing for a safe but prompt steering adjustment to the left to avoid impact.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce speed by 10 mph"
+   },
+   "G0064482": {
+    "warning_message": "Pothole detected ahead in the right wheel path. Prepare for a slight steering adjustment.",
+    "maneuver_suggestion": "Steer slightly left to position the hazard between the wheels. Reduce speed as a precaution.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is located directly in the right wheel path at a near distance, resulting in a medium risk score of 50.5. Although the pothole is shallow, its immediate proximity requires an avoidance maneuver. The image confirms the road is clear, allowing for a safe steering adjustment to the left.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce speed to 20 mph"
+   },
+   "G0064499": {
+    "warning_message": "Uneven road surface ahead on the right. Reduce speed.",
+    "maneuver_suggestion": "Steer slightly left within your lane and reduce speed to minimize impact.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth road defect is in the near-field right wheel path, resulting in a medium risk score of 44.2. Visual analysis confirms a narrow road with poor surface quality, where a controlled speed reduction and minor steering adjustment is safer than a significant avoidance maneuver.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce speed by 10-15 mph"
+   },
+   "G0064852": {
+    "warning_message": "Critical road hazard detected ahead on your right. Steer left immediately.",
+    "maneuver_suggestion": "Immediately steer slightly left towards the center of the road to avoid the hazard. Reduce speed to 15 mph.",
+    "urgency_level": "critical",
+    "reasoning": "A high-depth pothole with a critical risk score of 90.3 is located at a near distance (<10m). The visual context shows a narrow, deteriorated road with no safe shoulder, making an immediate steering adjustment to the left the only viable avoidance maneuver.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce to 15 mph"
+   },
+   "G0064488": {
+    "warning_message": "Multiple minor potholes detected ahead in your path. Prepare to adjust position.",
+    "maneuver_suggestion": "Shift to the left side of the lane and reduce speed to navigate the upcoming uneven section.",
+    "urgency_level": "medium",
+    "reasoning": "Multiple low-depth potholes are detected with medium risk scores (up to 50.5/100), all located in the right wheel path. Visual assessment confirms a concentrated patch of uneven road, and shifting left is a safe maneuver as the lane is clear of other traffic.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce speed by 10-15 mph"
+   },
+   "G0065300": {
+    "warning_message": "Minor pothole ahead in your path. Proceed with caution.",
+    "maneuver_suggestion": "Reduce speed slightly and steer left within the lane to avoid the hazard on the right.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is detected in the right wheel path at a far distance, resulting in a medium risk score of 42.7. The road is clear with no oncoming traffic, allowing ample time and space for a minor steering adjustment and precautionary speed reduction.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce speed by 5-10 mph"
+   },
+   "G0066028": {
+    "warning_message": "Pothole ahead in your right wheel path. Prepare to adjust steering.",
+    "maneuver_suggestion": "Steer slightly left to center the vehicle in the lane and reduce speed moderately.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is detected in the near-field (under 10m) directly in the right wheel path, yielding a medium risk score of 50.7. Visual analysis confirms the lane is wide enough and clear of other traffic, allowing for a safe, slight steering adjustment to the left to avoid the hazard.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce speed by 5-10 mph"
+   },
+   "G0066421": {
+    "warning_message": "High-risk pothole ahead in right wheel path. Steer left to avoid.",
+    "maneuver_suggestion": "Shift left within your lane immediately to avoid the hazard. Reduce speed to 15 mph as a precaution.",
+    "urgency_level": "high",
+    "reasoning": "A medium-depth pothole with a high risk score of 72.7 is detected at near distance, directly in the right wheel path. Visual context confirms the lane is clear on the left, allowing for an immediate steering maneuver to avoid impact.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0066561": {
+    "warning_message": "Multiple shallow potholes detected in your path. Prepare to adjust steering and reduce speed.",
+    "maneuver_suggestion": "Shift slightly left to straddle the upcoming road defects. Reduce speed to 15 mph to minimize impact.",
+    "urgency_level": "medium",
+    "reasoning": "Two low-depth potholes with medium risk scores (57.8 and 54.7) are located in the near distance (0-10m) and directly in the right wheel path. Visual inspection of the scene confirms the road is in poor condition, but a smoother path is available by shifting slightly to the left. A moderate speed reduction is advised due to the short reaction time.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Reduce to 15 mph"
+   },
+   "G0066579": {
+    "warning_message": "Multiple road defects ahead covering the lane. Reduce speed now.",
+    "maneuver_suggestion": "Reduce speed to 15 mph and steer towards the center of the lane to minimize impact.",
+    "urgency_level": "medium",
+    "reasoning": "The visual scene shows a cluster of potholes spanning the entire lane. Data confirms at least five low-depth potholes are at near distance in both the left and right wheel paths, with medium risk scores up to 57.8. Significant speed reduction is necessary due to the short reaction time and inability to avoid all hazards within the lane.",
+    "affected_lanes": [
+     "left",
+     "right",
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0066612": {
+    "warning_message": "Critical road damage ahead across the entire lane. Reduce speed immediately.",
+    "maneuver_suggestion": "Reduce speed to 10 mph immediately. Do not attempt to swerve as no clear path is available.",
+    "urgency_level": "critical",
+    "reasoning": "A critical risk pothole (Risk Score 80.0) of medium depth is in the immediate path, with multiple other high and medium risk hazards surrounding it. The visual scene confirms the road is completely deteriorated, making avoidance by steering impossible. Drastic speed reduction is required to mitigate certain impact and prevent vehicle damage.",
+    "affected_lanes": [
+     "left",
+     "right",
+     "center"
+    ],
+    "recommended_speed_reduction": "Reduce to 10 mph"
+   },
+   "G0066619": {
+    "warning_message": "Multiple potholes detected across the road ahead. Reduce speed and proceed with caution.",
+    "maneuver_suggestion": "Maintain current lane position and reduce speed to 15 mph to safely traverse the damaged road surface.",
+    "urgency_level": "medium",
+    "reasoning": "Multiple low-depth potholes are detected at near distance across both wheel paths, resulting in medium risk scores (up to 56.5/100). The image confirms a large patch of broken asphalt across the entire lane, making avoidance by steering impractical. The recommended action is to reduce speed significantly to minimize impact.",
+    "affected_lanes": [
+     "center",
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0066629": {
+    "warning_message": "Critical road damage ahead. Immediately steer to the left side of the road.",
+    "maneuver_suggestion": "Immediately steer left to use the left-most path and reduce speed to 10 mph to avoid a severe cluster of potholes.",
+    "urgency_level": "critical",
+    "reasoning": "A high-depth pothole with a critical risk score of 93.4 is detected at near distance on the right. The visual scene confirms a large cluster of severe potholes covering the right and center of the road, making an immediate evasive maneuver to the left necessary to avoid vehicle damage.",
+    "affected_lanes": [
+     "right",
+     "center"
+    ],
+    "recommended_speed_reduction": "Reduce to 10 mph"
+   },
+   "G0066641": {
+    "warning_message": "Poor road surface ahead with multiple minor potholes across the lane. Prepare to reduce speed.",
+    "maneuver_suggestion": "Reduce speed to 15 mph and proceed with caution. Straddle the center line if possible to find the smoothest path.",
+    "urgency_level": "medium",
+    "reasoning": "Multiple low-depth potholes with medium risk scores (~51/100) are detected at near distance in both the left and right wheel paths. The image confirms a generally degraded and uneven road surface, making a significant speed reduction the safest action over trying to steer around individual hazards.",
+    "affected_lanes": [
+     "left",
+     "right",
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0066651": {
+    "warning_message": "Warning: Multiple potholes ahead. The most significant hazard is in your left wheel path.",
+    "maneuver_suggestion": "Steer slightly right within the lane and immediately reduce speed to 15 mph.",
+    "urgency_level": "high",
+    "reasoning": "A medium-depth pothole with a high risk score of 78 is directly in the left wheel path at near distance. Additional low-depth potholes are also present in both wheel paths, visibly degrading the road surface. The safest action is to slow significantly and steer between the most severe hazards.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0066887": {
+    "warning_message": "Multiple shallow potholes ahead on the right side of the lane. Prepare to steer slightly left.",
+    "maneuver_suggestion": "Shift vehicle position to the left side of the current lane to avoid the road defects. Maintain current speed.",
+    "urgency_level": "medium",
+    "reasoning": "A cluster of five low-depth potholes is detected at a near distance on the right side of the lane. The highest risk score is 51.5 (Medium), warranting a maneuver. Visual confirmation shows a clear path on the left, making a slight steering adjustment the safest and most efficient action.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Maintain speed"
+   },
+   "G0067037": {
+    "warning_message": "Multiple potholes ahead across the lane. Reduce speed to cross safely.",
+    "maneuver_suggestion": "Reduce speed to 15 mph. Do not swerve, as both wheel paths are affected.",
+    "urgency_level": "medium",
+    "reasoning": "Two low-depth potholes are detected at near distance in both the left and right wheel paths, with medium risk scores (51-57/100). Visual context confirms the road is damaged across the lane, and pedestrians are on the left shoulder, making speed reduction the safest and only viable option.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0077960": {
+    "warning_message": "Multiple potholes detected across the lane ahead. Reduce speed for a rough surface.",
+    "maneuver_suggestion": "Reduce speed to 15 mph immediately. Maintain current lane position as potholes are in both wheel paths.",
+    "urgency_level": "medium",
+    "reasoning": "Three low-depth potholes are detected at near distance (0-10m) with medium risk scores (up to 59.4). The image confirms a broken road surface with hazards in both the left and right wheel paths, making a significant speed reduction the only safe maneuver to minimize impact.",
+    "affected_lanes": [
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0089433": {
+    "warning_message": "High-risk pothole detected ahead in your left wheel path. Immediate adjustment is recommended.",
+    "maneuver_suggestion": "Steer slightly to the right to position the pothole between the wheels. Reduce speed to 15 mph.",
+    "urgency_level": "high",
+    "reasoning": "A medium-depth pothole is in the immediate path of the left wheel at near distance, resulting in a high risk score of 68.6. The visual context confirms the road ahead is clear of traffic, allowing for a safe, slight steering maneuver to the right to avoid impact before the upcoming stop sign.",
+    "affected_lanes": [
+     "left"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0089830": {
+    "warning_message": "Uneven road surface ahead with multiple potholes in your path. Please reduce speed.",
+    "maneuver_suggestion": "Reduce speed to 15 mph and maintain the lane center to navigate the upcoming road defects.",
+    "urgency_level": "medium",
+    "reasoning": "Two low-depth potholes are detected at a near distance directly in both the left and right wheel paths, with risk scores of 56.3 and 53.9. The visual scene confirms a generally poor road surface across the lane. A moderate speed reduction is the safest action as maneuvering to either side is not a clear option.",
+    "affected_lanes": [
+     "left",
+     "right",
+     "center"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   },
+   "G0090163": {
+    "warning_message": "Pothole ahead on the left. Please reduce speed.",
+    "maneuver_suggestion": "Steer slightly right to center the vehicle in the lane and reduce speed to 10 mph.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole with a medium risk score of 46.5 is detected in the near-field and in the left wheel path. The visual context confirms a narrow passage between parked vehicles, preventing a lane change. The medium urgency is due to the short reaction time, requiring a speed reduction to safely traverse the minor hazard.",
+    "affected_lanes": [
+     "left"
+    ],
+    "recommended_speed_reduction": "Reduce to 10 mph"
+   },
+   "G0090220": {
+    "warning_message": "Critical road damage across entire lane ahead. Reduce speed immediately.",
+    "maneuver_suggestion": "Brake now. Reduce speed to 10 mph and maintain central path. Do not swerve.",
+    "urgency_level": "critical",
+    "reasoning": "A critical-risk pothole (97.4/100) with high depth is detected in the right wheel path at near distance. A secondary medium-risk pothole is in the left path. The image confirms the entire road surface is severely deteriorated, making an avoidance maneuver unsafe. Immediate, significant speed reduction is the only safe action to prevent vehicle damage.",
+    "affected_lanes": [
+     "right",
+     "left"
+    ],
+    "recommended_speed_reduction": "Reduce to 10 mph"
+   },
+   "G0114967": {
+    "warning_message": "Pothole detected ahead in your left wheel path. Prepare to adjust course.",
+    "maneuver_suggestion": "Steer slightly to the right to place the pothole between your wheels and reduce speed.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is directly in the left wheel path at a near distance (<10m). The risk score of 52.6 and the short reaction time justify a medium urgency, but the low depth allows for a controlled steering adjustment rather than hard braking. Visually, there is sufficient space to the right for this maneuver.",
+    "affected_lanes": [
+     "left"
+    ],
+    "recommended_speed_reduction": "20 mph"
+   },
+   "G0134508": {
+    "warning_message": "Minor road defect ahead in the right wheel path. Steer slightly left as you approach the stop sign.",
+    "maneuver_suggestion": "Steer slightly to the left to position the hazard between your wheels. Continue normal deceleration for the upcoming intersection.",
+    "urgency_level": "medium",
+    "reasoning": "A low-depth pothole is detected at near distance directly in the right wheel path, resulting in a medium risk score of 41.9. Since the vehicle is already slowing for the visible stop sign, a minor steering correction is the safest and most effective maneuver to avoid impact.",
+    "affected_lanes": [
+     "right"
+    ],
+    "recommended_speed_reduction": "Continue normal deceleration for stop sign"
+   },
+   "G0090391": {
+    "warning_message": "High-risk pothole cluster detected directly ahead. Reduce speed and prepare to maneuver.",
+    "maneuver_suggestion": "Reduce speed to 15 mph immediately and steer slightly to the left to navigate through the damaged area.",
+    "urgency_level": "high",
+    "reasoning": "A high-risk (70.1) pothole of medium depth is at a near distance to the right, complemented by two medium-risk potholes directly in the left and right wheel paths. The image confirms a dense cluster of hazards across the lane, making a significant speed reduction and slight maneuver necessary for safe traversal.",
+    "affected_lanes": [
+     "center",
+     "left",
+     "right"
+    ],
+    "recommended_speed_reduction": "15 mph"
+   }
+  }
+ }
+}

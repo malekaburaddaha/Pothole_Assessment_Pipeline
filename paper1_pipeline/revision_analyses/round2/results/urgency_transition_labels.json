@@ -1,0 +1,110 @@
+{
+ "high_to_medium": {
+  "n_scenes": 299,
+  "governing_severity": {
+   "low": 295,
+   "medium": 4
+  },
+  "governing_zone": {
+   "in_path_left": 113,
+   "in_lane_far_left": 7,
+   "in_path_right": 160,
+   "in_lane_far_right": 19
+  },
+  "governing_distance": {
+   "Near": 246,
+   "Far": 36,
+   "Medium Distance": 17
+  },
+  "governing_risk_category": {
+   "Medium": 298,
+   "Low": 1
+  },
+  "governing_in_path": 273,
+  "governing_high_in_path_near": 0,
+  "mean_potholes_per_scene": 2.47,
+  "hybrid_urgency_equals_rubric_category_pct": 99.7
+ },
+ "high_to_critical": {
+  "n_scenes": 110,
+  "governing_severity": {
+   "high": 94,
+   "medium": 16
+  },
+  "governing_zone": {
+   "in_path_right": 51,
+   "in_path_left": 36,
+   "in_lane_far_right": 9,
+   "in_lane_far_left": 14
+  },
+  "governing_distance": {
+   "Near": 109,
+   "Far": 1
+  },
+  "governing_risk_category": {
+   "Critical": 108,
+   "High": 2
+  },
+  "governing_in_path": 87,
+  "governing_high_in_path_near": 70,
+  "mean_potholes_per_scene": 3.79,
+  "hybrid_urgency_equals_rubric_category_pct": 98.2
+ },
+ "high_to_high": {
+  "n_scenes": 224,
+  "governing_severity": {
+   "medium": 206,
+   "high": 4,
+   "low": 14
+  },
+  "governing_zone": {
+   "in_lane_far_left": 16,
+   "in_path_left": 85,
+   "in_path_right": 104,
+   "in_lane_far_right": 19
+  },
+  "governing_distance": {
+   "Near": 209,
+   "Far": 10,
+   "Medium Distance": 5
+  },
+  "governing_risk_category": {
+   "High": 221,
+   "Medium": 2,
+   "Critical": 1
+  },
+  "governing_in_path": 189,
+  "governing_high_in_path_near": 2,
+  "mean_potholes_per_scene": 3.42,
+  "hybrid_urgency_equals_rubric_category_pct": 98.7
+ },
+ "all_scenes": {
+  "n_scenes": 1119,
+  "governing_severity": {
+   "low": 664,
+   "high": 137,
+   "medium": 318
+  },
+  "governing_zone": {
+   "in_path_left": 389,
+   "in_path_right": 567,
+   "in_lane_far_left": 63,
+   "in_lane_far_right": 100
+  },
+  "governing_distance": {
+   "Near": 931,
+   "Medium Distance": 48,
+   "Far": 140
+  },
+  "governing_risk_category": {
+   "Medium": 591,
+   "Critical": 156,
+   "High": 306,
+   "Low": 66
+  },
+  "governing_in_path": 956,
+  "governing_high_in_path_near": 95,
+  "mean_potholes_per_scene": 2.76,
+  "hybrid_urgency_equals_rubric_category_pct": 98.4
+ }
+}

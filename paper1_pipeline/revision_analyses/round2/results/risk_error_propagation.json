@@ -1,0 +1,341 @@
+{
+ "n_potholes": 3092,
+ "formula_reproduces_released_category_pct": 99.81,
+ "max_abs_R_formula_minus_released": 0.05,
+ "propagation": {
+  "-2_class": {
+   "n_potholes_shiftable": 173,
+   "R_change": -40,
+   "category_change_counts": {
+    "-2": 163,
+    "-1": 10
+   },
+   "pct_moved_by_exactly_shift": 94.22,
+   "not_moved_because_already_in_end_category": 0
+  },
+  "-1_class": {
+   "n_potholes_shiftable": 776,
+   "R_change": -20,
+   "category_change_counts": {
+    "-1": 766,
+    "0": 10
+   },
+   "pct_moved_by_exactly_shift": 98.71,
+   "not_moved_because_already_in_end_category": 10
+  },
+  "+1_class": {
+   "n_potholes_shiftable": 2919,
+   "R_change": 20,
+   "category_change_counts": {
+    "1": 2894,
+    "0": 25
+   },
+   "pct_moved_by_exactly_shift": 99.14,
+   "not_moved_because_already_in_end_category": 25
+  },
+  "+2_class": {
+   "n_potholes_shiftable": 2316,
+   "R_change": 40,
+   "category_change_counts": {
+    "2": 2270,
+    "1": 46
+   },
+   "pct_moved_by_exactly_shift": 98.01,
+   "not_moved_because_already_in_end_category": 0
+  }
+ },
+ "reachability": {
+  "low": {
+   "analytic_R_range_in_ENPAD_zones": [
+    24.0,
+    60.0
+   ],
+   "analytic_categories": [
+    "Low",
+    "Medium",
+    "High"
+   ],
+   "observed_R_range": [
+    28.2,
+    60.0
+   ],
+   "n": 2316
+  },
+  "medium": {
+   "analytic_R_range_in_ENPAD_zones": [
+    44.0,
+    80.0
+   ],
+   "analytic_categories": [
+    "Medium",
+    "High",
+    "Critical"
+   ],
+   "observed_R_range": [
+    50.0,
+    80.0
+   ],
+   "n": 603
+  },
+  "high": {
+   "analytic_R_range_in_ENPAD_zones": [
+    64.0,
+    100.0
+   ],
+   "analytic_categories": [
+    "High",
+    "Critical"
+   ],
+   "observed_R_range": [
+    75.4,
+    100.0
+   ],
+   "n": 173
+  }
+ },
+ "category_by_class": {
+  "low": {
+   "Low": 337,
+   "Medium": 1933,
+   "High": 46,
+   "Critical": 0
+  },
+  "medium": {
+   "Low": 0,
+   "Medium": 44,
+   "High": 534,
+   "Critical": 25
+  },
+  "high": {
+   "Low": 0,
+   "Medium": 0,
+   "High": 9,
+   "Critical": 164
+  }
+ },
+ "category_composition": {
+  "Low": {
+   "low": 337,
+   "medium": 0,
+   "high": 0
+  },
+  "Medium": {
+   "low": 1933,
+   "medium": 44,
+   "high": 0
+  },
+  "High": {
+   "low": 46,
+   "medium": 534,
+   "high": 9
+  },
+  "Critical": {
+   "low": 0,
+   "medium": 25,
+   "high": 164
+  }
+ },
+ "critical_medium_need_max_area_and_in_path": {
+  "n": 25,
+  "all_s_a_100": true,
+  "all_in_path": true
+ },
+ "variance_of_R": {
+  "var_R": 204.75,
+  "eta2_R_on_severity_class": 0.812,
+  "eta2_category_index_on_severity_class": 0.727,
+  "var_components": {
+   "s_d_w": 129.89,
+   "s_a_w": 37.42,
+   "s_p_w": 5.48
+  },
+  "spearman_category_vs_class": 0.832
+ },
+ "prediction_free_panel": {
+  "n_consensus_items": 101,
+  "pipeline_label_counts": {
+   "high": 27,
+   "low": 43,
+   "medium": 31
+  },
+  "enpad_prevalence": {
+   "low": 74.9,
+   "medium": 19.5,
+   "high": 5.6
+  },
+  "confusion_rows_human_category_cols_pipeline_category": [
+   [
+    2,
+    1,
+    1,
+    0
+   ],
+   [
+    3,
+    15,
+    5,
+    0
+   ],
+   [
+    0,
+    16,
+    12,
+    14
+   ],
+   [
+    0,
+    8,
+    10,
+    14
+   ]
+  ],
+  "human_critical_items": {
+   "n": 32,
+   "pipeline_category_counts": {
+    "Low": 0,
+    "Medium": 8,
+    "High": 10,
+    "Critical": 14
+   }
+  },
+  "raw": {
+   "exact_category_agreement_pct": {
+    "value": 42.6,
+    "ci95": [
+     33.7,
+     52.5
+    ]
+   },
+   "pipeline_lower_pct": {
+    "value": 36.6,
+    "ci95": [
+     28.7,
+     44.6
+    ]
+   },
+   "pipeline_higher_pct": {
+    "value": 20.8,
+    "ci95": [
+     14.9,
+     27.7
+    ]
+   },
+   "two_or_more_categories_apart_pct": {
+    "value": 8.9,
+    "ci95": [
+     4.0,
+     14.9
+    ]
+   },
+   "severity_class_agreement_pct": {
+    "value": 41.6,
+    "ci95": [
+     32.7,
+     51.5
+    ]
+   },
+   "human_critical_recovered_pct": {
+    "value": 43.8,
+    "ci95": [
+     29.6,
+     59.1
+    ]
+   },
+   "human_critical_share_pct": {
+    "value": 31.7,
+    "ci95": [
+     22.8,
+     40.6
+    ]
+   }
+  },
+  "weighted": {
+   "exact_category_agreement_pct": {
+    "value": 39.8,
+    "ci95": [
+     28.7,
+     51.4
+    ]
+   },
+   "pipeline_lower_pct": {
+    "value": 53.3,
+    "ci95": [
+     41.6,
+     64.4
+    ]
+   },
+   "pipeline_higher_pct": {
+    "value": 6.9,
+    "ci95": [
+     4.2,
+     9.8
+    ]
+   },
+   "two_or_more_categories_apart_pct": {
+    "value": 14.1,
+    "ci95": [
+     5.4,
+     23.1
+    ]
+   },
+   "severity_class_agreement_pct": {
+    "value": 39.2,
+    "ci95": [
+     28.3,
+     50.8
+    ]
+   },
+   "human_critical_recovered_pct": {
+    "value": 15.6,
+    "ci95": [
+     8.0,
+     28.4
+    ]
+   },
+   "human_critical_share_pct": {
+    "value": 24.0,
+    "ci95": [
+     15.0,
+     33.8
+    ]
+   }
+  }
+ },
+ "pothrgbd": {
+  "by_measured_class": {
+   "low": {
+    "n": 55,
+    "R_shift_counts": {
+     "+0": 36,
+     "+20": 18,
+     "+40": 1
+    },
+    "pct_lower": 0.0,
+    "pct_higher": 34.5
+   },
+   "medium": {
+    "n": 55,
+    "R_shift_counts": {
+     "-20": 29,
+     "+0": 25,
+     "+20": 1
+    },
+    "pct_lower": 52.7,
+    "pct_higher": 1.8
+   },
+   "high": {
+    "n": 41,
+    "R_shift_counts": {
+     "-40": 16,
+     "-20": 22,
+     "+0": 3
+    },
+    "pct_lower": 92.7,
+    "pct_higher": 0.0
+   }
+  },
+  "n": 151,
+  "pct_any_class_error": 57.6,
+  "pct_two_class_error": 11.3
+ }
+}
